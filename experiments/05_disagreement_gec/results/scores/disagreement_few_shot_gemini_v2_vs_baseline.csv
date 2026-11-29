@@ -1,0 +1,49 @@
+﻿dataset,subset,clips_scored,clips,corrected,baseline,WER_corrected_%,WER_baseline_%,difference,interval_low,interval_high,result,lines_changed_%,lines_improved,lines_worsened
+FLEURS,test + validation,all clips,251,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),11.4,20.64,-9.24,-10.29,-8.27,corrected lower,93.6,203,9
+FLEURS,test + validation,all clips,251,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),11.4,15.24,-3.84,-4.84,-2.96,corrected lower,80.9,137,29
+FLEURS,test + validation,all clips,251,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),11.4,12.57,-1.17,-1.77,-0.67,corrected lower,43.4,61,21
+FLEURS,test + validation,all clips,251,Gemini few-shot disagreement v2,ROVER voting (experiment 04),11.4,12.69,-1.29,-1.86,-0.8,corrected lower,55.4,79,26
+FLEURS,test + validation,references with 3+ words,251,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),11.4,20.64,-9.24,-10.29,-8.27,corrected lower,93.6,203,9
+FLEURS,test + validation,references with 3+ words,251,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),11.4,15.24,-3.84,-4.84,-2.96,corrected lower,80.9,137,29
+FLEURS,test + validation,references with 3+ words,251,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),11.4,12.57,-1.17,-1.77,-0.67,corrected lower,43.4,61,21
+FLEURS,test + validation,references with 3+ words,251,Gemini few-shot disagreement v2,ROVER voting (experiment 04),11.4,12.69,-1.29,-1.86,-0.8,corrected lower,55.4,79,26
+FLEURS,train,all clips,949,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),9.19,18.72,-9.52,-10.08,-9.0,corrected lower,91.6,795,25
+FLEURS,train,all clips,949,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),9.19,6.58,2.62,2.19,3.06,baseline lower,64.4,138,406
+FLEURS,train,all clips,949,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),9.19,12.89,-3.7,-4.13,-3.28,corrected lower,55.6,428,37
+FLEURS,train,all clips,949,Gemini few-shot disagreement v2,ROVER voting (experiment 04),9.19,11.44,-2.24,-2.6,-1.89,corrected lower,56.7,368,87
+FLEURS,train,references with 3+ words,949,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),9.19,18.72,-9.52,-10.08,-9.0,corrected lower,91.6,795,25
+FLEURS,train,references with 3+ words,949,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),9.19,6.58,2.62,2.19,3.06,baseline lower,64.4,138,406
+FLEURS,train,references with 3+ words,949,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),9.19,12.89,-3.7,-4.13,-3.28,corrected lower,55.6,428,37
+FLEURS,train,references with 3+ words,949,Gemini few-shot disagreement v2,ROVER voting (experiment 04),9.19,11.44,-2.24,-2.6,-1.89,corrected lower,56.7,368,87
+FLEURS,test + validation + train,all clips,1200,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),9.66,19.12,-9.46,-9.95,-8.99,corrected lower,92.0,998,34
+FLEURS,test + validation + train,all clips,1200,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),9.66,8.41,1.25,0.87,1.71,baseline lower,67.8,275,435
+FLEURS,test + validation + train,all clips,1200,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),9.66,12.82,-3.16,-3.54,-2.81,corrected lower,53.1,489,58
+FLEURS,test + validation + train,all clips,1200,Gemini few-shot disagreement v2,ROVER voting (experiment 04),9.66,11.7,-2.04,-2.36,-1.75,corrected lower,56.4,447,113
+FLEURS,test + validation + train,references with 3+ words,1200,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),9.66,19.12,-9.46,-9.95,-8.99,corrected lower,92.0,998,34
+FLEURS,test + validation + train,references with 3+ words,1200,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),9.66,8.41,1.25,0.87,1.71,baseline lower,67.8,275,435
+FLEURS,test + validation + train,references with 3+ words,1200,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),9.66,12.82,-3.16,-3.54,-2.81,corrected lower,53.1,489,58
+FLEURS,test + validation + train,references with 3+ words,1200,Gemini few-shot disagreement v2,ROVER voting (experiment 04),9.66,11.7,-2.04,-2.36,-1.75,corrected lower,56.4,447,113
+UrduSpeech,benchmark (human-checked references),all clips,175,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),6.76,16.38,-9.62,-11.24,-8.15,corrected lower,87.4,135,10
+UrduSpeech,benchmark (human-checked references),all clips,175,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),6.76,15.12,-8.36,-12.59,-5.26,corrected lower,78.3,107,13
+UrduSpeech,benchmark (human-checked references),all clips,175,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),6.76,7.51,-0.75,-1.44,-0.04,corrected lower,46.3,39,24
+UrduSpeech,benchmark (human-checked references),all clips,175,Gemini few-shot disagreement v2,ROVER voting (experiment 04),6.76,7.42,-0.65,-1.33,0.06,no reliable difference,58.3,52,31
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),6.76,16.38,-9.62,-11.24,-8.15,corrected lower,87.4,135,10
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),6.76,15.12,-8.36,-12.59,-5.26,corrected lower,78.3,107,13
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),6.76,7.51,-0.75,-1.44,-0.04,corrected lower,46.3,39,24
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Gemini few-shot disagreement v2,ROVER voting (experiment 04),6.76,7.42,-0.65,-1.33,0.06,no reliable difference,58.3,52,31
+UrduSpeech,corpus (Gemini references),all clips,1025,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),8.89,22.9,-14.02,-16.22,-11.98,corrected lower,93.9,821,74
+UrduSpeech,corpus (Gemini references),all clips,1025,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),8.89,14.76,-5.88,-6.61,-5.19,corrected lower,89.3,719,96
+UrduSpeech,corpus (Gemini references),all clips,1025,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),8.89,9.71,-0.82,-1.99,-0.03,corrected lower,66.7,377,204
+UrduSpeech,corpus (Gemini references),all clips,1025,Gemini few-shot disagreement v2,ROVER voting (experiment 04),8.89,9.71,-0.82,-1.22,-0.4,corrected lower,75.2,448,194
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),8.79,22.83,-14.04,-16.25,-12.21,corrected lower,94.4,815,66
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),8.79,14.61,-5.83,-6.6,-5.13,corrected lower,89.6,708,92
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),8.79,9.15,-0.37,-0.78,0.07,no reliable difference,67.7,375,202
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Gemini few-shot disagreement v2,ROVER voting (experiment 04),8.79,9.62,-0.83,-1.22,-0.42,corrected lower,76.1,445,190
+UrduSpeech,benchmark + corpus,all clips,1200,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),8.69,22.31,-13.62,-15.64,-11.91,corrected lower,92.9,956,84
+UrduSpeech,benchmark + corpus,all clips,1200,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),8.69,14.8,-6.1,-6.9,-5.44,corrected lower,87.7,826,109
+UrduSpeech,benchmark + corpus,all clips,1200,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),8.69,9.51,-0.81,-1.86,-0.08,corrected lower,63.7,416,228
+UrduSpeech,benchmark + corpus,all clips,1200,Gemini few-shot disagreement v2,ROVER voting (experiment 04),8.69,9.5,-0.81,-1.17,-0.41,corrected lower,72.8,500,225
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Gemini few-shot disagreement v2,Whisper-large-v3 (baseline),8.6,22.24,-13.64,-15.71,-11.9,corrected lower,93.4,950,76
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Gemini few-shot disagreement v2,Omnilingual LLM 1B v2 (baseline),8.6,14.66,-6.06,-6.77,-5.36,corrected lower,87.9,815,105
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Gemini few-shot disagreement v2,Indic Transcribe Core (baseline),8.6,9.0,-0.4,-0.8,0.03,no reliable difference,64.5,414,226
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Gemini few-shot disagreement v2,ROVER voting (experiment 04),8.6,9.42,-0.81,-1.17,-0.4,corrected lower,73.4,497,221

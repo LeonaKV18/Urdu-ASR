@@ -1,0 +1,37 @@
+﻿dataset,subset,clips_scored,clips,corrected,baseline,WER_corrected_%,WER_baseline_%,difference,interval_low,interval_high,result,lines_changed_%,lines_improved,lines_worsened
+FLEURS,test + validation,all clips,251,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.85,20.64,-5.8,-6.62,-4.98,corrected lower,94.8,182,26
+FLEURS,test + validation,all clips,251,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),13.28,15.24,-1.97,-2.95,-1.06,corrected lower,83.3,121,46
+FLEURS,test + validation,all clips,251,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.87,12.57,0.29,-0.22,0.77,no reliable difference,67.7,55,65
+FLEURS,test + validation,references with 3+ words,251,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.85,20.64,-5.8,-6.62,-4.98,corrected lower,94.8,182,26
+FLEURS,test + validation,references with 3+ words,251,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),13.28,15.24,-1.97,-2.95,-1.06,corrected lower,83.3,121,46
+FLEURS,test + validation,references with 3+ words,251,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.87,12.57,0.29,-0.22,0.77,no reliable difference,67.7,55,65
+FLEURS,train,all clips,949,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),13.59,18.72,-5.13,-5.53,-4.73,corrected lower,91.8,644,104
+FLEURS,train,all clips,949,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),8.04,6.58,1.47,1.13,1.79,baseline lower,70.1,184,371
+FLEURS,train,all clips,949,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.14,12.89,-0.75,-1.05,-0.39,corrected lower,71.1,317,228
+FLEURS,train,references with 3+ words,949,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),13.59,18.72,-5.13,-5.53,-4.73,corrected lower,91.8,644,104
+FLEURS,train,references with 3+ words,949,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),8.04,6.58,1.47,1.13,1.79,baseline lower,70.1,184,371
+FLEURS,train,references with 3+ words,949,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.14,12.89,-0.75,-1.05,-0.39,corrected lower,71.1,317,228
+FLEURS,test + validation + train,all clips,1200,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),13.85,19.12,-5.27,-5.64,-4.88,corrected lower,92.4,826,130
+FLEURS,test + validation + train,all clips,1200,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),9.15,8.41,0.74,0.39,1.07,baseline lower,72.8,305,417
+FLEURS,test + validation + train,all clips,1200,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.3,12.82,-0.53,-0.81,-0.24,corrected lower,70.4,372,293
+FLEURS,test + validation + train,references with 3+ words,1200,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),13.85,19.12,-5.27,-5.64,-4.88,corrected lower,92.4,826,130
+FLEURS,test + validation + train,references with 3+ words,1200,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),9.15,8.41,0.74,0.39,1.07,baseline lower,72.8,305,417
+FLEURS,test + validation + train,references with 3+ words,1200,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),12.3,12.82,-0.53,-0.81,-0.24,corrected lower,70.4,372,293
+UrduSpeech,benchmark (human-checked references),all clips,175,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),10.14,16.38,-6.24,-7.48,-4.89,corrected lower,77.7,103,14
+UrduSpeech,benchmark (human-checked references),all clips,175,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.43,15.12,-3.69,-5.57,-2.46,corrected lower,76.0,85,20
+UrduSpeech,benchmark (human-checked references),all clips,175,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),7.49,7.51,-0.02,-0.73,0.75,no reliable difference,51.4,38,41
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),10.14,16.38,-6.24,-7.48,-4.89,corrected lower,77.7,103,14
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.43,15.12,-3.69,-5.57,-2.46,corrected lower,76.0,85,20
+UrduSpeech,benchmark (human-checked references),references with 3+ words,175,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),7.49,7.51,-0.02,-0.73,0.75,no reliable difference,51.4,38,41
+UrduSpeech,corpus (Gemini references),all clips,1025,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.98,22.9,-7.92,-9.47,-6.9,corrected lower,83.2,677,84
+UrduSpeech,corpus (Gemini references),all clips,1025,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.97,14.76,-2.79,-3.07,-2.46,corrected lower,81.5,536,138
+UrduSpeech,corpus (Gemini references),all clips,1025,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),9.16,9.71,-0.55,-0.79,-0.32,corrected lower,67.3,360,220
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.9,22.83,-7.93,-9.22,-6.97,corrected lower,84.6,676,83
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.83,14.61,-2.79,-3.08,-2.52,corrected lower,81.9,532,137
+UrduSpeech,corpus (Gemini references),references with 3+ words,999,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),8.6,9.15,-0.55,-0.77,-0.33,corrected lower,68.5,359,219
+UrduSpeech,benchmark + corpus,all clips,1200,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.54,22.31,-7.77,-9.06,-6.87,corrected lower,82.4,780,98
+UrduSpeech,benchmark + corpus,all clips,1200,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.92,14.8,-2.87,-3.17,-2.6,corrected lower,80.7,621,158
+UrduSpeech,benchmark + corpus,all clips,1200,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),9.01,9.51,-0.5,-0.71,-0.28,corrected lower,65.0,398,261
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Whisper-large-v3 + Gemini zero-shot,Whisper-large-v3 (baseline),14.47,22.24,-7.77,-9.0,-6.88,corrected lower,83.6,779,97
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Omnilingual LLM 1B v2 + Gemini zero-shot,Omnilingual LLM 1B v2 (baseline),11.79,14.66,-2.87,-3.14,-2.6,corrected lower,81.0,617,157
+UrduSpeech,benchmark + corpus,references with 3+ words,1174,Indic Transcribe Core + Gemini zero-shot,Indic Transcribe Core (baseline),8.5,9.0,-0.5,-0.71,-0.29,corrected lower,65.9,397,260
