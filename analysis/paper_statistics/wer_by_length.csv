@@ -1,0 +1,89 @@
+﻿subset,length_bin,clips,reference_words,system,WER
+FLEURS test + validation,1-16,35,477,base_W,24.11
+FLEURS test + validation,1-16,35,477,base_O,16.35
+FLEURS test + validation,1-16,35,477,base_I,14.05
+FLEURS test + validation,1-16,35,477,gemini_fs_W,16.77
+FLEURS test + validation,1-16,35,477,gemini_fs_O,13.0
+FLEURS test + validation,1-16,35,477,gemini_fs_I,12.37
+FLEURS test + validation,1-16,35,477,gemma_fs_I,15.51
+FLEURS test + validation,1-16,35,477,fusion_gemini,10.48
+FLEURS test + validation,1-16,35,477,fusion_gemma,13.0
+FLEURS test + validation,1-16,35,477,rover,13.63
+FLEURS test + validation,1-16,35,477,dis_gemma_v2,12.37
+FLEURS test + validation,17-35,174,4513,base_W,19.94
+FLEURS test + validation,17-35,174,4513,base_O,15.33
+FLEURS test + validation,17-35,174,4513,base_I,12.36
+FLEURS test + validation,17-35,174,4513,gemini_fs_W,14.05
+FLEURS test + validation,17-35,174,4513,gemini_fs_O,12.85
+FLEURS test + validation,17-35,174,4513,gemini_fs_I,12.41
+FLEURS test + validation,17-35,174,4513,gemma_fs_I,13.34
+FLEURS test + validation,17-35,174,4513,fusion_gemini,11.08
+FLEURS test + validation,17-35,174,4513,fusion_gemma,12.56
+FLEURS test + validation,17-35,174,4513,rover,12.52
+FLEURS test + validation,17-35,174,4513,dis_gemma_v2,12.43
+FLEURS test + validation,36-70,41,1750,base_W,21.49
+FLEURS test + validation,36-70,41,1750,base_O,14.74
+FLEURS test + validation,36-70,41,1750,base_I,12.74
+FLEURS test + validation,36-70,41,1750,gemini_fs_W,15.2
+FLEURS test + validation,36-70,41,1750,gemini_fs_O,13.6
+FLEURS test + validation,36-70,41,1750,gemini_fs_I,13.09
+FLEURS test + validation,36-70,41,1750,gemma_fs_I,14.51
+FLEURS test + validation,36-70,41,1750,fusion_gemini,11.89
+FLEURS test + validation,36-70,41,1750,fusion_gemma,14.0
+FLEURS test + validation,36-70,41,1750,rover,12.91
+FLEURS test + validation,36-70,41,1750,dis_gemma_v2,12.97
+FLEURS test + validation,>70,1,76,base_W,21.05
+FLEURS test + validation,>70,1,76,base_O,14.47
+FLEURS test + validation,>70,1,76,base_I,11.84
+FLEURS test + validation,>70,1,76,gemini_fs_W,14.47
+FLEURS test + validation,>70,1,76,gemini_fs_O,11.84
+FLEURS test + validation,>70,1,76,gemini_fs_I,15.79
+FLEURS test + validation,>70,1,76,gemma_fs_I,14.47
+FLEURS test + validation,>70,1,76,fusion_gemini,14.47
+FLEURS test + validation,>70,1,76,fusion_gemma,11.84
+FLEURS test + validation,>70,1,76,rover,11.84
+FLEURS test + validation,>70,1,76,dis_gemma_v2,9.21
+UrduSpeech all,1-16,355,2975,base_W,65.08
+UrduSpeech all,1-16,355,2975,base_O,40.54
+UrduSpeech all,1-16,355,2975,base_I,37.34
+UrduSpeech all,1-16,355,2975,gemini_fs_W,52.81
+UrduSpeech all,1-16,355,2975,gemini_fs_O,39.8
+UrduSpeech all,1-16,355,2975,gemini_fs_I,38.82
+UrduSpeech all,1-16,355,2975,gemma_fs_I,31.97
+UrduSpeech all,1-16,355,2975,fusion_gemini,33.18
+UrduSpeech all,1-16,355,2975,fusion_gemma,35.97
+UrduSpeech all,1-16,355,2975,rover,28.64
+UrduSpeech all,1-16,355,2975,dis_gemma_v2,31.19
+UrduSpeech all,17-35,168,4267,base_W,22.57
+UrduSpeech all,17-35,168,4267,base_O,17.81
+UrduSpeech all,17-35,168,4267,base_I,12.44
+UrduSpeech all,17-35,168,4267,gemini_fs_W,17.98
+UrduSpeech all,17-35,168,4267,gemini_fs_O,15.09
+UrduSpeech all,17-35,168,4267,gemini_fs_I,12.61
+UrduSpeech all,17-35,168,4267,gemma_fs_I,14.04
+UrduSpeech all,17-35,168,4267,fusion_gemini,11.69
+UrduSpeech all,17-35,168,4267,fusion_gemma,14.11
+UrduSpeech all,17-35,168,4267,rover,12.28
+UrduSpeech all,17-35,168,4267,dis_gemma_v2,14.11
+UrduSpeech all,36-70,320,16657,base_W,21.2
+UrduSpeech all,36-70,320,16657,base_O,12.88
+UrduSpeech all,36-70,320,16657,base_I,8.23
+UrduSpeech all,36-70,320,16657,gemini_fs_W,13.02
+UrduSpeech all,36-70,320,16657,gemini_fs_O,10.31
+UrduSpeech all,36-70,320,16657,gemini_fs_I,7.4
+UrduSpeech all,36-70,320,16657,gemma_fs_I,8.71
+UrduSpeech all,36-70,320,16657,fusion_gemini,6.89
+UrduSpeech all,36-70,320,16657,fusion_gemma,10.8
+UrduSpeech all,36-70,320,16657,rover,8.42
+UrduSpeech all,36-70,320,16657,dis_gemma_v2,9.44
+UrduSpeech all,>70,357,36497,base_W,19.3
+UrduSpeech all,>70,357,36497,base_O,13.22
+UrduSpeech all,>70,357,36497,base_I,7.48
+UrduSpeech all,>70,357,36497,gemini_fs_W,10.63
+UrduSpeech all,>70,357,36497,gemini_fs_O,9.97
+UrduSpeech all,>70,357,36497,gemini_fs_I,6.61
+UrduSpeech all,>70,357,36497,gemma_fs_I,7.52
+UrduSpeech all,>70,357,36497,fusion_gemini,6.5
+UrduSpeech all,>70,357,36497,fusion_gemma,10.26
+UrduSpeech all,>70,357,36497,rover,8.11
+UrduSpeech all,>70,357,36497,dis_gemma_v2,9.48

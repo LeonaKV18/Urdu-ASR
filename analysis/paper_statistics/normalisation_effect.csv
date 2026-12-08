@@ -1,0 +1,13 @@
+﻿subset,recogniser,WER_raw,WER_letters only,WER_full normaliser
+FLEURS test + validation,Whisper-large-v3,23.21,22.51,20.64
+FLEURS test + validation,Omnilingual LLM 1B v2,17.46,17.05,15.24
+FLEURS test + validation,Indic Transcribe Core,15.16,14.51,12.57
+FLEURS train,Whisper-large-v3,21.54,21.05,18.72
+FLEURS train,Omnilingual LLM 1B v2,8.89,8.7,6.58
+FLEURS train,Indic Transcribe Core,15.26,14.72,12.89
+UrduSpeech benchmark,Whisper-large-v3,22.25,21.87,16.38
+UrduSpeech benchmark,Omnilingual LLM 1B v2,21.23,20.96,15.12
+UrduSpeech benchmark,Indic Transcribe Core,14.03,13.65,7.51
+UrduSpeech corpus,Whisper-large-v3,28.75,28.35,22.9
+UrduSpeech corpus,Omnilingual LLM 1B v2,21.04,20.73,14.76
+UrduSpeech corpus,Indic Transcribe Core,16.47,16.14,9.71

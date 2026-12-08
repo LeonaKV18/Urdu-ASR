@@ -1,0 +1,7 @@
+﻿subset,clips,distinct_normalised_references,distinct_clusters,category_news,category_podcast
+FLEURS test + validation,251,210,210,,
+FLEURS train,949,763,763,,
+FLEURS all,1200,973,973,,
+UrduSpeech benchmark,175,175,21,91.0,84.0
+UrduSpeech corpus,1025,974,220,529.0,496.0
+UrduSpeech all,1200,1149,241,620.0,580.0

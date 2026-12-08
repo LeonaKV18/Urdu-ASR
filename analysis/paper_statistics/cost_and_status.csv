@@ -1,0 +1,17 @@
+﻿system,label,clips,calls,tokens_in,tokens_out,summed_call_minutes,status_ok,status_cut_off,status_corrected,status_no_error_found,status_failed_verification,status_model_kept_original,status_not_confident,status_unparseable,blanks,blanks_filled,status_no_disagreement,status_partly_filled
+gemma_zs_W,Whisper-large-v3 + Gemma zero-shot,2400,2400,409448,127425,264.4,2395.0,5.0,,,,,,,,,,
+gemma_fs_W,Whisper-large-v3 + Gemma few-shot,2400,2400,1165448,126043,261.6,2398.0,2.0,,,,,,,,,,
+gemini_fs_W,Whisper-large-v3 + Gemini few-shot,2400,2400,1144870,123794,50.3,2400.0,,,,,,,,,,,
+gemma_3step_W,Whisper-large-v3 + Gemma three-step,2400,8118,3195741,611310,716.7,,16.0,1631.0,544.0,105.0,59.0,44.0,1.0,,,,
+gemma_zs_O,Omnilingual LLM 1B v2 + Gemma zero-shot,2400,2400,408859,126242,262.6,2400.0,,,,,,,,,,,
+gemma_fs_O,Omnilingual LLM 1B v2 + Gemma few-shot,2400,2400,1164859,126300,264.4,2400.0,,,,,,,,,,,
+gemini_fs_O,Omnilingual LLM 1B v2 + Gemini few-shot,2400,2400,1144390,124124,47.9,2400.0,,,,,,,,,,,
+gemma_3step_O,Omnilingual LLM 1B v2 + Gemma three-step,2400,7123,2711001,500453,594.0,,9.0,1281.0,872.0,112.0,82.0,43.0,1.0,,,,
+gemma_zs_I,Indic Transcribe Core + Gemma zero-shot,2400,2400,410056,127995,262.4,2399.0,1.0,,,,,,,,,,
+gemma_fs_I,Indic Transcribe Core + Gemma few-shot,2400,2400,1158856,127700,266.7,2399.0,1.0,,,,,,,,,,
+gemini_fs_I,Indic Transcribe Core + Gemini few-shot,2400,2400,1138430,125532,46.5,2400.0,,,,,,,,,,,
+gemma_3step_I,Indic Transcribe Core + Gemma three-step,2400,6727,2530842,456968,544.3,,5.0,1137.0,1016.0,80.0,98.0,63.0,1.0,,,,
+fusion_gemma,Gemma few-shot fusion,2400,2400,2185963,124933,446.7,2400.0,,,,,,,,,,,
+fusion_gemini,Gemini few-shot fusion,2400,2400,2165460,123915,48.7,2400.0,,,,,,,,,,,
+rover,ROVER voting,2400,0,0,0,0.1,2400.0,,,,,,,,,,,
+dis_gemma_v2,Gemma few-shot disagreement v2,2400,2321,1894698,70546,130.6,2320.0,,,,,,,,11886.0,11885.0,79.0,1.0

@@ -1,0 +1,247 @@
+python 3.12.6; numpy 2.1.1; pandas 2.3.2; scipy 1.15.3
+clips: {'FLEURS test + validation': 251, 'FLEURS train': 949, 'FLEURS all': 1200, 'UrduSpeech benchmark': 175, 'UrduSpeech corpus': 1025, 'UrduSpeech all': 1200}
+systems loaded: 19
+   skipped (file not present): gemini_zs_W  [02_gec_single_recogniser/results/corrections/gec_zero_shot_gemini.csv]
+   skipped (file not present): gemini_zs_O  [02_gec_single_recogniser/results/corrections/gec_zero_shot_gemini.csv]
+   skipped (file not present): gemini_zs_I  [02_gec_single_recogniser/results/corrections/gec_zero_shot_gemini.csv]
+   skipped (file not present): dis_gemini  [05_disagreement_gec/results/corrections/disagreement_few_shot_gemini.csv]
+
+== 1. Reproduction of the stored scores
+   402 stored values compared; 0 differ by more than 0.01 (rounding).
+
+== 2. Main table
+subset         FLEURS test + validation  UrduSpeech benchmark  UrduSpeech corpus
+system                                                                          
+base_W                            20.64                 16.38              22.90
+gemma_zs_W                        19.41                 14.92              20.58
+gemma_fs_W                        18.79                 15.02              19.93
+gemini_fs_W                       14.54                  9.16              14.36
+gemma_3step_W                     21.05                 18.81              24.81
+base_O                            15.24                 15.12              14.76
+gemma_zs_O                        15.32                 14.43              14.85
+gemma_fs_O                        15.01                 14.36              14.82
+gemini_fs_O                       13.04                 11.51              11.93
+gemma_3step_O                     16.80                 18.14              18.33
+base_I                            12.57                  7.51               9.71
+gemma_zs_I                        13.92                  8.63               9.66
+gemma_fs_I                        13.81                  8.25               9.64
+gemini_fs_I                       12.62                  7.09               9.01
+gemma_3step_I                     14.33                 11.36              13.04
+fusion_gemma                      12.95                  8.96              12.24
+fusion_gemini                     11.28                  6.18               8.50
+rover                             12.69                  7.42               9.71
+dis_gemma_v2                      12.53                 10.63              10.89
+
+== 3. Paired comparisons (B = 10000, seed 42)
+                  subset             A      B  diff_A_minus_B  ci_low  ci_high  cluster_ci_low  cluster_ci_high  P_A_lower
+FLEURS test + validation    gemma_zs_W base_W           -1.23   -1.77    -0.68           -1.80            -0.66     1.0000
+FLEURS test + validation    gemma_fs_W base_W           -1.85   -2.41    -1.28           -2.46            -1.24     1.0000
+FLEURS test + validation   gemini_fs_W base_W           -6.10   -7.00    -5.17           -7.13            -5.10     1.0000
+FLEURS test + validation gemma_3step_W base_W            0.41   -0.09     0.92           -0.12             1.00     0.0511
+FLEURS test + validation    gemma_zs_O base_O            0.07   -0.77     0.83           -0.85             0.89     0.4054
+FLEURS test + validation    gemma_fs_O base_O           -0.23   -1.07     0.51           -1.13             0.57     0.7088
+FLEURS test + validation   gemini_fs_O base_O           -2.20   -3.15    -1.33           -3.18            -1.32     1.0000
+FLEURS test + validation gemma_3step_O base_O            1.56    0.64     2.44            0.65             2.43     0.0006
+FLEURS test + validation    gemma_zs_I base_I            1.35    0.88     1.83            0.81             1.92     0.0000
+FLEURS test + validation    gemma_fs_I base_I            1.23    0.78     1.71            0.71             1.79     0.0000
+FLEURS test + validation   gemini_fs_I base_I            0.04   -0.53     0.63           -0.61             0.69     0.4316
+FLEURS test + validation gemma_3step_I base_I            1.76    1.28     2.30            1.27             2.31     0.0000
+FLEURS test + validation  fusion_gemma base_W           -7.69   -8.67    -6.74           -8.75            -6.66     1.0000
+FLEURS test + validation  fusion_gemma base_O           -2.29   -3.32    -1.27           -3.42            -1.24     1.0000
+FLEURS test + validation  fusion_gemma base_I            0.38   -0.14     0.92           -0.18             0.99     0.0717
+FLEURS test + validation fusion_gemini base_W           -9.36  -10.36    -8.41          -10.46            -8.32     1.0000
+FLEURS test + validation fusion_gemini base_O           -3.96   -4.99    -2.96           -5.03            -2.95     1.0000
+FLEURS test + validation fusion_gemini base_I           -1.29   -1.87    -0.75           -1.93            -0.67     1.0000
+FLEURS test + validation         rover base_W           -7.95   -8.82    -7.13           -8.92            -7.03     1.0000
+FLEURS test + validation         rover base_O           -2.55   -3.54    -1.62           -3.61            -1.60     1.0000
+FLEURS test + validation         rover base_I            0.12   -0.28     0.52           -0.32             0.54     0.2695
+FLEURS test + validation  dis_gemma_v2 base_W           -8.11   -9.08    -7.14           -9.14            -7.08     1.0000
+FLEURS test + validation  dis_gemma_v2 base_O           -2.71   -3.64    -1.87           -3.71            -1.84     1.0000
+FLEURS test + validation  dis_gemma_v2 base_I           -0.04   -0.56     0.47           -0.60             0.50     0.5523
+    UrduSpeech benchmark    gemma_zs_W base_W           -1.45   -2.24    -0.72           -3.07            -0.17     1.0000
+    UrduSpeech benchmark    gemma_fs_W base_W           -1.36   -2.25    -0.53           -3.20             0.14     0.9993
+    UrduSpeech benchmark   gemini_fs_W base_W           -7.22   -8.87    -5.65          -10.58            -4.42     1.0000
+    UrduSpeech benchmark gemma_3step_W base_W            2.44    1.45     3.67            0.13             4.77     0.0000
+    UrduSpeech benchmark    gemma_zs_O base_O           -0.69   -2.08     0.35           -1.47            -0.22     0.8747
+    UrduSpeech benchmark    gemma_fs_O base_O           -0.76   -2.21     0.27           -1.42            -0.35     0.8983
+    UrduSpeech benchmark   gemini_fs_O base_O           -3.62   -5.28    -2.31           -4.82            -2.75     1.0000
+    UrduSpeech benchmark gemma_3step_O base_O            3.02    1.93     4.39            0.61             5.06     0.0000
+    UrduSpeech benchmark    gemma_zs_I base_I            1.13    0.34     2.09           -0.14             2.21     0.0012
+    UrduSpeech benchmark    gemma_fs_I base_I            0.75    0.23     1.30           -0.54             1.71     0.0026
+    UrduSpeech benchmark   gemini_fs_I base_I           -0.42   -1.22     0.42           -1.92             0.86     0.8376
+    UrduSpeech benchmark gemma_3step_I base_I            3.85    2.03     6.65            0.89             6.73     0.0000
+    UrduSpeech benchmark  fusion_gemma base_W           -7.42   -8.87    -6.03           -9.87            -5.54     1.0000
+    UrduSpeech benchmark  fusion_gemma base_O           -6.16   -9.39    -3.45          -10.67            -3.72     1.0000
+    UrduSpeech benchmark  fusion_gemma base_I            1.45   -0.02     3.26           -0.70             3.44     0.0257
+    UrduSpeech benchmark fusion_gemini base_W          -10.20  -11.87    -8.63          -12.94            -8.28     1.0000
+    UrduSpeech benchmark fusion_gemini base_O           -8.94  -13.36    -5.64          -15.13            -5.94     1.0000
+    UrduSpeech benchmark fusion_gemini base_I           -1.33   -2.23    -0.40           -3.05             0.11     0.9965
+    UrduSpeech benchmark         rover base_W           -8.96  -10.40    -7.63          -10.52            -7.76     1.0000
+    UrduSpeech benchmark         rover base_O           -7.71  -11.90    -4.59          -12.97            -4.85     1.0000
+    UrduSpeech benchmark         rover base_I           -0.09   -0.67     0.47           -0.68             0.47     0.6170
+    UrduSpeech benchmark  dis_gemma_v2 base_W           -5.74   -8.31    -2.29           -8.46            -1.59     0.9989
+    UrduSpeech benchmark  dis_gemma_v2 base_O           -4.49   -5.92    -3.25           -6.32            -3.28     1.0000
+    UrduSpeech benchmark  dis_gemma_v2 base_I            3.13    0.37     7.48            0.35             8.42     0.0028
+       UrduSpeech corpus    gemma_zs_W base_W           -2.32   -3.25    -1.57           -3.33            -1.43     1.0000
+       UrduSpeech corpus    gemma_fs_W base_W           -2.97   -4.36    -1.92           -4.28            -1.92     1.0000
+       UrduSpeech corpus   gemini_fs_W base_W           -8.55  -10.11    -7.41           -9.68            -7.50     1.0000
+       UrduSpeech corpus gemma_3step_W base_W            1.90    1.10     2.78            1.04             2.84     0.0000
+       UrduSpeech corpus    gemma_zs_O base_O            0.08   -0.15     0.36           -0.18             0.38     0.2655
+       UrduSpeech corpus    gemma_fs_O base_O            0.05   -0.18     0.32           -0.26             0.40     0.3427
+       UrduSpeech corpus   gemini_fs_O base_O           -2.83   -3.13    -2.54           -3.23            -2.45     1.0000
+       UrduSpeech corpus gemma_3step_O base_O            3.57    2.66     4.55            2.37             4.86     0.0000
+       UrduSpeech corpus    gemma_zs_I base_I           -0.05   -1.13     0.63           -1.26             0.67     0.5096
+       UrduSpeech corpus    gemma_fs_I base_I           -0.07   -1.16     0.59           -1.31             0.67     0.5318
+       UrduSpeech corpus   gemini_fs_I base_I           -0.69   -0.93    -0.46           -0.99            -0.41     1.0000
+       UrduSpeech corpus gemma_3step_I base_I            3.34    2.50     4.28            2.27             4.38     0.0000
+       UrduSpeech corpus  fusion_gemma base_W          -10.66  -12.85    -8.85          -12.93            -8.67     1.0000
+       UrduSpeech corpus  fusion_gemma base_O           -2.52   -3.40    -1.62           -3.36            -1.67     1.0000
+       UrduSpeech corpus  fusion_gemma base_I            2.54    1.25     3.61            0.95             3.91     0.0004
+       UrduSpeech corpus fusion_gemini base_W          -14.40  -16.68   -12.44          -17.06           -12.07     1.0000
+       UrduSpeech corpus fusion_gemini base_O           -6.26   -7.03    -5.48           -6.94            -5.62     1.0000
+       UrduSpeech corpus fusion_gemini base_I           -1.21   -2.39    -0.31           -2.53            -0.25     0.9960
+       UrduSpeech corpus         rover base_W          -13.19  -15.48   -11.23          -16.23           -10.68     1.0000
+       UrduSpeech corpus         rover base_O           -5.06   -5.71    -4.47           -5.80            -4.31     1.0000
+       UrduSpeech corpus         rover base_I            0.00   -1.06     0.62           -1.19             0.63     0.4502
+       UrduSpeech corpus  dis_gemma_v2 base_W          -12.01  -14.21   -10.13          -14.50            -9.84     1.0000
+       UrduSpeech corpus  dis_gemma_v2 base_O           -3.87   -4.46    -3.21           -4.50            -3.19     1.0000
+       UrduSpeech corpus  dis_gemma_v2 base_I            1.18   -0.08     2.24           -0.28             2.36     0.0328
+
+== 4. Effect of a correction on clips and reference words
+                  subset             A      B  improved_pct  unchanged_pct  degraded_pct  words_fixed  words_broken  B_errorfree_damaged_pct
+FLEURS test + validation    gemma_fs_W base_W          48.2           34.3          17.5          205            76                     22.2
+FLEURS test + validation   gemini_fs_W base_W          72.9           14.3          12.7          510           112                     44.4
+FLEURS test + validation    gemma_fs_O base_O          28.3           44.6          27.1          132           117                     40.9
+FLEURS test + validation   gemini_fs_O base_O          50.6           27.5          21.9          280           140                     36.4
+FLEURS test + validation    gemma_fs_I base_I           8.8           62.2          29.1           27           118                     20.9
+FLEURS test + validation   gemini_fs_I base_I          25.9           48.2          25.9           92           115                     27.9
+FLEURS test + validation fusion_gemini base_W          84.1           13.1           2.8          669            81                     11.1
+FLEURS test + validation fusion_gemini base_O          60.6           23.1          16.3          407           138                     27.3
+FLEURS test + validation fusion_gemini base_I          29.1           60.2          10.8          115            78                      7.0
+FLEURS test + validation         rover base_W          82.9           13.9           3.2          565            49                     11.1
+FLEURS test + validation         rover base_O          49.0           34.3          16.7          298           101                     22.7
+FLEURS test + validation         rover base_I          15.9           63.7          20.3           44            79                     20.9
+    UrduSpeech benchmark    gemma_fs_W base_W          34.3           40.6          25.1          156            74                     33.3
+    UrduSpeech benchmark   gemini_fs_W base_W          61.1           27.4          11.4          463            72                     20.0
+    UrduSpeech benchmark    gemma_fs_O base_O          23.4           50.9          25.7          105            71                     43.3
+    UrduSpeech benchmark   gemini_fs_O base_O          48.6           35.4          16.0          268            88                     26.7
+    UrduSpeech benchmark    gemma_fs_I base_I          13.7           53.1          33.1           37            81                     52.0
+    UrduSpeech benchmark   gemini_fs_I base_I          30.3           45.7          24.0          111            89                     30.0
+    UrduSpeech benchmark fusion_gemini base_W          74.3           22.3           3.4          593            59                      0.0
+    UrduSpeech benchmark fusion_gemini base_O          61.7           29.7           8.6          530            78                     10.0
+    UrduSpeech benchmark fusion_gemini base_I          32.6           45.1          22.3          129            90                     24.0
+    UrduSpeech benchmark         rover base_W          76.6           20.0           3.4          520            39                      6.7
+    UrduSpeech benchmark         rover base_O          56.6           36.0           7.4          447            48                     13.3
+    UrduSpeech benchmark         rover base_I          20.0           60.6          19.4           63            77                     20.0
+       UrduSpeech corpus    gemma_fs_W base_W          46.2           33.0          20.8         1613           599                     36.8
+       UrduSpeech corpus   gemini_fs_W base_W          66.0           25.6           8.4         4459           502                     18.4
+       UrduSpeech corpus    gemma_fs_O base_O          26.5           45.8          27.7          595           678                     37.9
+       UrduSpeech corpus   gemini_fs_O base_O          54.6           30.9          14.4         2028           612                     34.5
+       UrduSpeech corpus    gemma_fs_I base_I          19.3           48.6          32.1          394           658                     41.2
+       UrduSpeech corpus   gemini_fs_I base_I          36.0           41.9          22.1          975           644                     26.8
+       UrduSpeech corpus fusion_gemini base_W          79.6           14.5           5.9         7048           681                     13.2
+       UrduSpeech corpus fusion_gemini base_O          71.7           17.0          11.3         4272          1005                     17.2
+       UrduSpeech corpus fusion_gemini base_I          44.6           33.2          22.2         1383          1193                     23.7
+       UrduSpeech corpus         rover base_W          79.6           14.9           5.5         6219           519                     15.8
+       UrduSpeech corpus         rover base_O          66.1           22.4          11.4         3286           686                     22.4
+       UrduSpeech corpus         rover base_I          21.1           45.8          33.2          516           993                     23.7
+
+== 5. Shared versus unique recogniser errors
+                  subset  missed_by_all_three_pct  missed_by_exactly_one_pct  I_missed_but_another_correct_pct
+FLEURS test + validation                     7.09                      10.59                              28.1
+            FLEURS train                     4.20                       8.56                              57.3
+              FLEURS all                     4.81                       8.99                              51.1
+    UrduSpeech benchmark                     3.49                      13.02                              42.9
+       UrduSpeech corpus                     4.42                      13.89                              40.6
+          UrduSpeech all                     4.33                      13.81                              40.8
+
+== 5b. Error categories (counts of edits, % of reference words)
+FLEURS test + validation
+system              base_W  base_O  base_I
+category                                  
+deletion              0.67    0.57    0.54
+insertion             0.25    0.32    0.41
+word_boundary         1.61    2.32    2.71
+digits                0.04    0.23    0.00
+latin                 0.00    0.00    0.00
+one_char              4.84    3.65    2.55
+other_substitution   13.22    8.14    6.35
+UrduSpeech benchmark
+system              base_W  base_O  base_I
+category                                  
+deletion              1.69    1.02    0.51
+insertion             0.47    0.51    0.65
+word_boundary         0.84    0.84    1.31
+digits                0.02    0.67    0.00
+latin                 0.96    0.00    0.00
+one_char              4.18    2.64    2.18
+other_substitution    8.22    9.45    2.85
+UrduSpeech corpus
+system              base_W  base_O  base_I
+category                                  
+deletion              2.65    1.90    1.11
+insertion             0.67    0.54    0.71
+word_boundary         0.68    0.96    1.02
+digits                0.11    0.36    0.00
+latin                 0.28    0.02    0.00
+one_char              3.92    2.52    1.83
+other_substitution   14.59    8.46    5.03
+
+== 6. WER by reference length
+   bin edges (quartiles of reference length over FLEURS test + validation and UrduSpeech): [16, 35, 70]
+system                                     base_W  base_O  base_I  gemini_fs_W  gemini_fs_O  gemini_fs_I  gemma_fs_I  fusion_gemini  fusion_gemma  rover  dis_gemma_v2
+subset                   length_bin clips                                                                                                                             
+FLEURS test + validation 1-16       35      24.11   16.35   14.05        16.77        13.00        12.37       15.51          10.48         13.00  13.63         12.37
+                         17-35      174     19.94   15.33   12.36        14.05        12.85        12.41       13.34          11.08         12.56  12.52         12.43
+                         36-70      41      21.49   14.74   12.74        15.20        13.60        13.09       14.51          11.89         14.00  12.91         12.97
+                         >70        1       21.05   14.47   11.84        14.47        11.84        15.79       14.47          14.47         11.84  11.84          9.21
+UrduSpeech all           1-16       355     65.08   40.54   37.34        52.81        39.80        38.82       31.97          33.18         35.97  28.64         31.19
+                         17-35      168     22.57   17.81   12.44        17.98        15.09        12.61       14.04          11.69         14.11  12.28         14.11
+                         36-70      320     21.20   12.88    8.23        13.02        10.31         7.40        8.71           6.89         10.80   8.42          9.44
+                         >70        357     19.30   13.22    7.48        10.63         9.97         6.61        7.52           6.50         10.26   8.11          9.48
+
+== 7. Few-shot example sentences that also occur among the scored references
+   1 scored clip(s) share a normalised reference with a few-shot example
+                         clip_id                    example_clip
+fleurs/test/11435065495993884398 fleurs/test/5871438281700834673
+
+== 8. Cost and status counts from the corrections files
+       system  calls  tokens_in  tokens_out  summed_call_minutes
+   gemma_zs_W   2400     409448      127425                264.4
+   gemma_fs_W   2400    1165448      126043                261.6
+  gemini_fs_W   2400    1144870      123794                 50.3
+gemma_3step_W   8118    3195741      611310                716.7
+   gemma_zs_O   2400     408859      126242                262.6
+   gemma_fs_O   2400    1164859      126300                264.4
+  gemini_fs_O   2400    1144390      124124                 47.9
+gemma_3step_O   7123    2711001      500453                594.0
+   gemma_zs_I   2400     410056      127995                262.4
+   gemma_fs_I   2400    1158856      127700                266.7
+  gemini_fs_I   2400    1138430      125532                 46.5
+gemma_3step_I   6727    2530842      456968                544.3
+ fusion_gemma   2400    2185963      124933                446.7
+fusion_gemini   2400    2165460      123915                 48.7
+        rover      0          0           0                  0.1
+ dis_gemma_v2   2321    1894698       70546                130.6
+
+== 9. Effect of the normaliser on WER, and description of the evaluation clips
+                  subset            recogniser  WER_raw  WER_letters only  WER_full normaliser
+FLEURS test + validation      Whisper-large-v3    23.21             22.51                20.64
+FLEURS test + validation Omnilingual LLM 1B v2    17.46             17.05                15.24
+FLEURS test + validation Indic Transcribe Core    15.16             14.51                12.57
+            FLEURS train      Whisper-large-v3    21.54             21.05                18.72
+            FLEURS train Omnilingual LLM 1B v2     8.89              8.70                 6.58
+            FLEURS train Indic Transcribe Core    15.26             14.72                12.89
+    UrduSpeech benchmark      Whisper-large-v3    22.25             21.87                16.38
+    UrduSpeech benchmark Omnilingual LLM 1B v2    21.23             20.96                15.12
+    UrduSpeech benchmark Indic Transcribe Core    14.03             13.65                 7.51
+       UrduSpeech corpus      Whisper-large-v3    28.75             28.35                22.90
+       UrduSpeech corpus Omnilingual LLM 1B v2    21.04             20.73                14.76
+       UrduSpeech corpus Indic Transcribe Core    16.47             16.14                 9.71
+                  subset  clips  distinct_normalised_references  distinct_clusters  category_news  category_podcast
+FLEURS test + validation    251                             210                210            NaN               NaN
+            FLEURS train    949                             763                763            NaN               NaN
+              FLEURS all   1200                             973                973            NaN               NaN
+    UrduSpeech benchmark    175                             175                 21           91.0              84.0
+       UrduSpeech corpus   1025                             974                220          529.0             496.0
+          UrduSpeech all   1200                            1149                241          620.0             580.0

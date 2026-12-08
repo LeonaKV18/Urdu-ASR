@@ -1,0 +1,403 @@
+﻿file,kind,subset,item,max_abs_diff
+gec_zero_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,FLEURS test + validation,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS test + validation,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS train,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS train,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,FLEURS train,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS train,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS train,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,FLEURS all,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,FLEURS all,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,FLEURS all,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS all,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,FLEURS all,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech benchmark,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech benchmark,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech corpus,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech corpus,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Whisper-large-v3 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma zero-shot,0.0
+gec_zero_shot_gemma,score,UrduSpeech all,Indic Transcribe Core + Gemma zero-shot,0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech all,Whisper-large-v3 + Gemma zero-shot vs Whisper-large-v3 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma zero-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_zero_shot_gemma,bootstrap,UrduSpeech all,Indic Transcribe Core + Gemma zero-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,FLEURS test + validation,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS test + validation,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS train,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS train,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,FLEURS train,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS train,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS train,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,FLEURS all,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,FLEURS all,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,FLEURS all,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS all,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,FLEURS all,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech benchmark,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech benchmark,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech corpus,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech corpus,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemma,score,UrduSpeech all,Whisper-large-v3 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma few-shot,0.0
+gec_few_shot_gemma,score,UrduSpeech all,Indic Transcribe Core + Gemma few-shot,0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech all,Whisper-large-v3 + Gemma few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemma,bootstrap,UrduSpeech all,Indic Transcribe Core + Gemma few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS test + validation,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,FLEURS test + validation,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS test + validation,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS train,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS train,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS train,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,FLEURS train,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS train,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS train,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,FLEURS all,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS all,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,FLEURS all,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,FLEURS all,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS all,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,FLEURS all,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech benchmark,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech benchmark,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech benchmark,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech corpus,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech corpus,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech corpus,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+gec_few_shot_gemini,score,UrduSpeech all,Whisper-large-v3 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech all,Omnilingual LLM 1B v2 + Gemini few-shot,0.0
+gec_few_shot_gemini,score,UrduSpeech all,Indic Transcribe Core + Gemini few-shot,0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech all,Whisper-large-v3 + Gemini few-shot vs Whisper-large-v3 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech all,Omnilingual LLM 1B v2 + Gemini few-shot vs Omnilingual LLM 1B v2 (baseline),0.0
+gec_few_shot_gemini,bootstrap,UrduSpeech all,Indic Transcribe Core + Gemini few-shot vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS test + validation,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,FLEURS test + validation,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS test + validation,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS test + validation,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS train,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,FLEURS train,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS train,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS train,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,FLEURS all,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,FLEURS all,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS all,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,FLEURS all,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech benchmark,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech benchmark,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech benchmark,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech benchmark,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech corpus,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech corpus,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech corpus,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech corpus,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemma,score,UrduSpeech all,Gemma few-shot fusion,0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech all,Gemma few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech all,Gemma few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemma,bootstrap,UrduSpeech all,Gemma few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS test + validation,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,FLEURS test + validation,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS test + validation,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS test + validation,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS train,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,FLEURS train,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS train,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS train,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,FLEURS all,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,FLEURS all,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS all,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,FLEURS all,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech benchmark,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech benchmark,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech benchmark,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech benchmark,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech corpus,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech corpus,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech corpus,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech corpus,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+fusion_few_shot_gemini,score,UrduSpeech all,Gemini few-shot fusion,0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech all,Gemini few-shot fusion vs Whisper-large-v3 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech all,Gemini few-shot fusion vs Omnilingual LLM 1B v2 (baseline),0.0
+fusion_few_shot_gemini,bootstrap,UrduSpeech all,Gemini few-shot fusion vs Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+rover,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS test + validation,ROVER voting,0.0
+rover,bootstrap,FLEURS test + validation,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,FLEURS test + validation,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,FLEURS test + validation,ROVER voting vs Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+rover,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS train,ROVER voting,0.0
+rover,bootstrap,FLEURS train,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,FLEURS train,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,FLEURS train,ROVER voting vs Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+rover,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+rover,score,FLEURS all,ROVER voting,0.0
+rover,bootstrap,FLEURS all,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,FLEURS all,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,FLEURS all,ROVER voting vs Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+rover,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech benchmark,ROVER voting,0.0
+rover,bootstrap,UrduSpeech benchmark,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,UrduSpeech benchmark,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,UrduSpeech benchmark,ROVER voting vs Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+rover,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech corpus,ROVER voting,0.0
+rover,bootstrap,UrduSpeech corpus,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,UrduSpeech corpus,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,UrduSpeech corpus,ROVER voting vs Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+rover,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+rover,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+rover,score,UrduSpeech all,ROVER voting,0.0
+rover,bootstrap,UrduSpeech all,ROVER voting vs Whisper-large-v3 (baseline),0.0
+rover,bootstrap,UrduSpeech all,ROVER voting vs Omnilingual LLM 1B v2 (baseline),0.0
+rover,bootstrap,UrduSpeech all,ROVER voting vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS test + validation,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS test + validation,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS test + validation,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS test + validation,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS train,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS train,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS train,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS train,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,FLEURS all,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS all,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS all,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,FLEURS all,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech benchmark,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech benchmark,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech benchmark,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech benchmark,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech corpus,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech corpus,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech corpus,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech corpus,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+disagreement_few_shot_gemma_v2,score,UrduSpeech all,Gemma few-shot disagreement v2,0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech all,Gemma few-shot disagreement v2 vs Whisper-large-v3 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech all,Gemma few-shot disagreement v2 vs Omnilingual LLM 1B v2 (baseline),0.0
+disagreement_few_shot_gemma_v2,bootstrap,UrduSpeech all,Gemma few-shot disagreement v2 vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS test + validation,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,FLEURS test + validation,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS test + validation,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS test + validation,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,FLEURS test + validation,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS test + validation,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS test + validation,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS train,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,FLEURS train,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,FLEURS train,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS train,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS train,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS train,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,FLEURS train,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS train,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS train,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS all,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,FLEURS all,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,FLEURS all,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,FLEURS all,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS all,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,FLEURS all,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,FLEURS all,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS all,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,FLEURS all,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech benchmark,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,UrduSpeech benchmark,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech benchmark,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech benchmark,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,UrduSpeech benchmark,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech benchmark,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech benchmark,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech corpus,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,UrduSpeech corpus,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech corpus,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech corpus,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,UrduSpeech corpus,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech corpus,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech corpus,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech all,Whisper-large-v3 (baseline),0.0
+three_step_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,score,UrduSpeech all,Indic Transcribe Core (baseline),0.0
+three_step_gemma,score,UrduSpeech all,Whisper-large-v3 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma three-step,0.0
+three_step_gemma,score,UrduSpeech all,Indic Transcribe Core + Gemma three-step,0.0
+three_step_gemma,bootstrap,UrduSpeech all,Whisper-large-v3 + Gemma three-step vs Whisper-large-v3 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech all,Omnilingual LLM 1B v2 + Gemma three-step vs Omnilingual LLM 1B v2 (baseline),0.0
+three_step_gemma,bootstrap,UrduSpeech all,Indic Transcribe Core + Gemma three-step vs Indic Transcribe Core (baseline),0.0
