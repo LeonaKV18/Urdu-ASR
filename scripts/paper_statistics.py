@@ -41,7 +41,7 @@ from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-EXP = ROOT / "experiments"
+EXP = ROOT / "experiments" / "r1_gec_and_fusion_fleurs_us"
 
 # ---------------------------------------------------------------- normaliser (clean_urdu v1)
 _DIAC_RE = re.compile("[ؐ-ؚـً-ٰۖ-ۜ۟-۪ۨ-ۭ]")
@@ -87,15 +87,17 @@ REGISTRY["fusion_gemini"] = ("03_fusion_gec/results/corrections/fusion_few_shot_
 REGISTRY["rover"] = ("04_fusion_rover/results/corrections/rover.csv", "rover", "ROVER voting", _ALL)
 REGISTRY["dis_gemma_v2"] = ("05_disagreement_gec/results/corrections/disagreement_few_shot_gemma_v2.csv",
                             "disagreement_v2", "Gemma few-shot disagreement v2", _ALL)
-REGISTRY["dis_gemini"] = ("05_disagreement_gec/results/corrections/disagreement_few_shot_gemini.csv",
+REGISTRY["dis_gemini"] = ("05_disagreement_gec/results/corrections/disagreement_few_shot_gemini_v2.csv",
                           "disagreement_v2", "Gemini few-shot disagreement", _ALL)
 
 # stored score files used for the reproduction check: (folder, file stem)
 STORED = [("02_gec_single_recogniser", "gec_zero_shot_gemma"), ("02_gec_single_recogniser", "gec_few_shot_gemma"),
-          ("02_gec_single_recogniser", "gec_few_shot_gemini"), ("03_fusion_gec", "fusion_few_shot_gemma"),
+          ("02_gec_single_recogniser", "gec_few_shot_gemini"), ("02_gec_single_recogniser", "gec_zero_shot_gemini"),
+          ("03_fusion_gec", "fusion_few_shot_gemma"),
           ("03_fusion_gec", "fusion_few_shot_gemini"), ("04_fusion_rover", "rover"),
           ("05_disagreement_gec", "disagreement_few_shot_gemma"),
-          ("05_disagreement_gec", "disagreement_few_shot_gemma_v2"), ("06_three_step_gec", "three_step_gemma")]
+          ("05_disagreement_gec", "disagreement_few_shot_gemma_v2"),
+          ("05_disagreement_gec", "disagreement_few_shot_gemini_v2"), ("06_three_step_gec", "three_step_gemma")]
 
 SUBSET_NAMES = ["FLEURS test + validation", "FLEURS train", "FLEURS all",
                 "UrduSpeech benchmark", "UrduSpeech corpus", "UrduSpeech all"]

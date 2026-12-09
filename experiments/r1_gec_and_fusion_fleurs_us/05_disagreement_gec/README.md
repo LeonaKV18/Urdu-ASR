@@ -1,6 +1,6 @@
 # 05 Disagreement GEC
 
-The three transcripts are aligned word by word, as in ROVER. Words all three recognisers agree on are kept as written. Each place where they differ becomes a numbered blank listing what each recogniser wrote there. The LLM fills every blank: it can pick one of the options or write a different word. Prompt `disagreement_few_shot` in [PROMPTS.md](../../PROMPTS.md).
+The three transcripts are aligned word by word, as in ROVER. Words all three recognisers agree on are kept as written. Each place where they differ becomes a numbered blank listing what each recogniser wrote there. The LLM fills every blank: it can pick one of the options or write a different word. Prompt `disagreement_few_shot` in [PROMPTS.md](../../../PROMPTS.md).
 
 This limits the LLM to the places where the recognisers already doubt the text. Clips where the three transcripts fully agree make no LLM call. The result is scored against each of the three baselines from [01](../01_baseline_transcription/README.md).
 
@@ -11,6 +11,7 @@ This limits the LLM to the places where the recognisers already doubt the text. 
 | `disagreement_few_shot_gemma.ipynb` | Gemma-3-12B |
 | `disagreement_few_shot_gemini.ipynb` | Gemini |
 | `disagreement_few_shot_gemma_v2.ipynb` | Gemma-3-12B, v2 (see below) |
+| `disagreement_few_shot_gemini_v2.ipynb` | Gemini, v2 |
 
 ### v2: the LLM answers only the blanks
 
@@ -31,8 +32,14 @@ NVIDIA GeForce RTX 4080 (16 GB), Intel i9-13900K, 62 GiB RAM, Ubuntu 22.04.4 LTS
 
 ## Results
 
-Not run yet.
+WER %. Columns: 251, 175 and 1,025 clips. Benchmark references are human-checked; corpus references are Gemini-written. Intervals are in `results/scores/`.
+
+| System | FLEURS test+val | UrduSpeech benchmark | UrduSpeech corpus |
+|---|---|---|---|
+| Indic, no correction | 12.57 | 7.51 | 9.71 |
+| Gemma v2 | 12.53 | 10.63 | 10.89 |
+| Gemini v2 | 11.40 | 6.76 | 8.89 |
 
 ## What it shows
 
-Not run yet.
+Gemini v2 is lower than Indic on all three sets; Gemma v2 is not. On the corpus, 0.46 of Gemini's 0.82-point gain comes from the one runaway clip described in [03](../03_fusion_gec/README.md).

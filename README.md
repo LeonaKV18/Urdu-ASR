@@ -11,24 +11,31 @@ Urdu-ASR/
 ├── data/
 │   ├── samples_FLEURS.csv                    the FLEURS clips: clip_id, subset, duration, reference
 │   ├── samples_UrduSpeech_news_podcast.csv   the UrduSpeech clips, same columns
+│   ├── urduspeech_benchmark_dataset_transcription.csv   second text of the 175 benchmark clips (used by 08)
 │   ├── transcripts/                          each recogniser's transcripts + all three side by side
 │   ├── few_shot_examples.csv                 the five example clips used in few-shot prompts (never scored)
 │   └── few_shot_candidates/                  the 40 clips the examples were picked from, with transcripts
 └── experiments/
-    ├── 01_baseline_transcription/   transcribe all clips with the 3 recognisers; transcribe candidate few-shot example clips
-    ├── 02_gec_single_recogniser/    GEC: an LLM corrects one recogniser's transcript (Gemma, Gemini; zero-shot, few-shot)
-    ├── 03_fusion_gec/               fusion GEC: an LLM sees all 3 transcripts and writes one corrected text
-    ├── 04_fusion_rover/             fusion by word-level voting (ROVER), no LLM
-    ├── 05_disagreement_gec/         fusion GEC: an LLM fills only the places where the recognisers disagree
-    └── 06_three_step_gec/           GEC with pre-detection, chain-of-thought correction and verification (RLLM-CF)
-
+    ├── r1_gec_and_fusion_fleurs_us/     round 1: the 2,400 FLEURS and UrduSpeech clips
+    │   ├── 01_baseline_transcription/   transcribe all clips with the 3 recognisers
+    │   ├── 02_gec_single_recogniser/    an LLM corrects one recogniser's transcript
+    │   ├── 03_fusion_gec/               an LLM sees all 3 transcripts
+    │   ├── 04_fusion_rover/             word-level voting (ROVER), no LLM
+    │   ├── 05_disagreement_gec/         an LLM fills only the places where the recognisers disagree
+    │   ├── 06_three_step_gec/           pre-detection, correction and verification (RLLM-CF)
+    │   ├── 07_youtube_spot_check/       the 3 recognisers on 30 YouTube Shorts
+    │   └── 08_released_correctors/      Haider et al.'s fine-tuned correctors on our transcripts
+    └── r2_finetuned_correctors/         round 2 (planned): train our own correctors
+        └── 01_baseline_transcription/   transcribe the round 2 clips (data/round2/)
 ```
+
+`scripts/paper_statistics.py` computes the paper's tables into `analysis/paper_statistics/`.
 
 Each experiment folder has one notebook per task, a `README.md` and a `results/` folder.
 
 ## Data
 
-The samples files and all three recognisers' transcripts in `data/` are produced by `experiments/01_baseline_transcription`. Every later experiment reads them from `data/`, joining on `clip_id`.
+The samples files and all three recognisers' transcripts in `data/` are produced by `experiments/r1_gec_and_fusion_fleurs_us/01_baseline_transcription`. Every later experiment reads them from `data/`, joining on `clip_id`.
 
 | Dataset | Clips | Subsets | 
 |---|---|---|
@@ -77,11 +84,15 @@ Word confidence is saved for Whisper only. Omnilingual's and Indic's transcribe 
 
 ## Results
 
+Figures in brackets: FLEURS test+val / UrduSpeech benchmark / UrduSpeech corpus.
+
 | Experiment | Headline | Details |
 |---|---|---|
-| 01 Baseline transcription | Indic Transcribe is best: 7.51% WER on the 175 human-checked UrduSpeech clips (Omnilingual 15.12%, Whisper 16.38%) | [README](experiments/01_baseline_transcription/README.md) |
-| 02 GEC on single recogniser | Not run yet | [README](experiments/02_gec_single_recogniser/README.md) |
-| 03 Fusion GEC | Not run yet | [README](experiments/03_fusion_gec/README.md) |
-| 04 Fusion by ROVER voting | Not run yet | [README](experiments/04_fusion_rover/README.md) |
-| 05 Disagreement GEC | Not run yet | [README](experiments/05_disagreement_gec/README.md) |
-| 06 Three-step GEC | Not run yet | [README](experiments/06_three_step_gec/README.md) |
+| 01 Baseline transcription | Indic Transcribe is the best recogniser (7.51% WER on the 175 benchmark clips) | [README](experiments/r1_gec_and_fusion_fleurs_us/01_baseline_transcription/README.md) |
+| 02 Single-recogniser GEC | Gemini helps Whisper and Omnilingual; neither corrector reliably helps Indic on human references | [README](experiments/r1_gec_and_fusion_fleurs_us/02_gec_single_recogniser/README.md) |
+| 03 Fusion GEC | Gemini fusion is best (11.28 / 6.18 / 8.50) | [README](experiments/r1_gec_and_fusion_fleurs_us/03_fusion_gec/README.md) |
+| 04 ROVER voting | No reliable change from Indic | [README](experiments/r1_gec_and_fusion_fleurs_us/04_fusion_rover/README.md) |
+| 05 Disagreement GEC | Helps with Gemini, not with Gemma | [README](experiments/r1_gec_and_fusion_fleurs_us/05_disagreement_gec/README.md) |
+| 06 Three-step GEC | Raises WER in every case | [README](experiments/r1_gec_and_fusion_fleurs_us/06_three_step_gec/README.md) |
+| 07 YouTube spot check | Indic best (13.20%) | [README](experiments/r1_gec_and_fusion_fleurs_us/07_youtube_spot_check/README.md) |
+| 08 Released correctors | Not run yet | [README](experiments/r1_gec_and_fusion_fleurs_us/08_released_correctors/README.md) |

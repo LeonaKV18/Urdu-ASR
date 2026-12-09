@@ -1,6 +1,6 @@
 # 03 Fusion GEC
 
-An LLM receives the Whisper, Omnilingual and Indic Transcribe transcripts of a clip together, with five examples, and writes one corrected line. Prompt `fusion_few_shot` in [PROMPTS.md](../../PROMPTS.md).
+An LLM receives the Whisper, Omnilingual and Indic Transcribe transcripts of a clip together, with five examples, and writes one corrected line. Prompt `fusion_few_shot` in [PROMPTS.md](../../../PROMPTS.md).
 
 The fused line is scored against each of the three baselines from [01](../01_baseline_transcription/README.md).
 
@@ -26,8 +26,14 @@ NVIDIA GeForce RTX 4080 (16 GB), Intel i9-13900K, 62 GiB RAM, Ubuntu 22.04.4 LTS
 
 ## Results
 
-Not run yet.
+WER %. Columns: 251, 175 and 1,025 clips. Benchmark references are human-checked; corpus references are Gemini-written. Intervals are in `results/scores/`.
+
+| System | FLEURS test+val | UrduSpeech benchmark | UrduSpeech corpus |
+|---|---|---|---|
+| Indic, no correction | 12.57 | 7.51 | 9.71 |
+| Gemma five-shot fusion | 12.95 | 8.96 | 12.24 |
+| Gemini five-shot fusion | 11.28 | 6.18 | 8.50 |
 
 ## What it shows
 
-Not run yet.
+Gemini fusion has the lowest WER on all three sets; Gemma fusion does not improve on Indic. One corpus clip (1-word reference, 256 words from Indic) inflates Indic's corpus WER: without it the corpus gain of Gemini fusion is 0.75 points, not 1.21.

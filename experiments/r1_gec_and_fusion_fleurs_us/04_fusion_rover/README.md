@@ -20,8 +20,13 @@ NVIDIA GeForce RTX 4080 (16 GB), Intel i9-13900K, 62 GiB RAM, Ubuntu 22.04.4 LTS
 
 ## Results
 
-Not run yet.
+WER %. Columns: 251, 175 and 1,025 clips. Benchmark references are human-checked; corpus references are Gemini-written. Intervals are in `results/scores/`.
+
+| System | FLEURS test+val | UrduSpeech benchmark | UrduSpeech corpus |
+|---|---|---|---|
+| Indic, no correction | 12.57 | 7.51 | 9.71 |
+| ROVER voting | 12.69 | 7.42 | 9.71 |
 
 ## What it shows
 
-Not run yet.
+Voting does not differ reliably from Indic on any set.
