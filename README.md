@@ -11,7 +11,7 @@ Urdu-ASR/
 ├── data/
 │   ├── samples_FLEURS.csv                    the FLEURS clips: clip_id, subset, duration, reference
 │   ├── samples_UrduSpeech_news_podcast.csv   the UrduSpeech clips, same columns
-│   ├── urduspeech_benchmark_dataset_transcription.csv   second text of the 175 benchmark clips (used by 08)
+│   ├── urduspeech_benchmark_dataset_transcription.csv   second text of the 175 benchmark clips (used by the round 2 notebooks)
 │   ├── transcripts/                          each recogniser's transcripts + all three side by side
 │   ├── few_shot_examples.csv                 the five example clips used in few-shot prompts (never scored)
 │   └── few_shot_candidates/                  the 40 clips the examples were picked from, with transcripts
@@ -23,10 +23,16 @@ Urdu-ASR/
     │   ├── 04_fusion_rover/             word-level voting (ROVER), no LLM
     │   ├── 05_disagreement_gec/         an LLM fills only the places where the recognisers disagree
     │   ├── 06_three_step_gec/           pre-detection, correction and verification (RLLM-CF)
-    │   ├── 07_youtube_spot_check/       the 3 recognisers on 30 YouTube Shorts
-    │   └── 08_released_correctors/      Haider et al.'s fine-tuned correctors on our transcripts
+    │   └── 07_youtube_spot_check/       the 3 recognisers on 30 YouTube Shorts
     └── r2_finetuned_correctors/         round 2 (planned): train our own correctors
-        └── 01_baseline_transcription/   transcribe the round 2 clips (data/round2/)
+        ├── 01_baseline_transcription/   transcribe the round 2 clips (data/round2/)
+        ├── 02_released_correctors/      Haider et al.'s adapters on all three recognisers
+        ├── 03_trained_voter/            a small classifier replaces ROVER's vote
+        ├── 04_tinyaya_indic/            Tiny-Aya-Fire fine-tuned on the Indic transcript
+        ├── 05_tinyaya_three_recognisers/  the same, on all three transcripts
+        ├── 06_mt5_three_recognisers/    mT5-small fine-tuned on all three transcripts
+        ├── 07_byt5_three_recognisers/   ByT5-small fine-tuned on all three transcripts
+        └── compare.py                   one table: recognisers, released and trained correctors, round 1
 ```
 
 `scripts/paper_statistics.py` computes the paper's tables into `analysis/paper_statistics/`.
@@ -95,4 +101,3 @@ Figures in brackets: FLEURS test+val / UrduSpeech benchmark / UrduSpeech corpus.
 | 05 Disagreement GEC | Helps with Gemini, not with Gemma | [README](experiments/r1_gec_and_fusion_fleurs_us/05_disagreement_gec/README.md) |
 | 06 Three-step GEC | Raises WER in every case | [README](experiments/r1_gec_and_fusion_fleurs_us/06_three_step_gec/README.md) |
 | 07 YouTube spot check | Indic best (13.20%) | [README](experiments/r1_gec_and_fusion_fleurs_us/07_youtube_spot_check/README.md) |
-| 08 Released correctors | Not run yet | [README](experiments/r1_gec_and_fusion_fleurs_us/08_released_correctors/README.md) |

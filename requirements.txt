@@ -1,8 +1,9 @@
-# Packages for the correction and fusion notebooks (experiments 02 to 06).
+# Packages for the correction and fusion notebooks (experiments 02 to 06, and round 2 experiment 03).
 # Only minimum versions are set, so anything already installed that meets them is left alone.
-# The baseline transcription notebooks (experiment 01) and experiment 08 (see its README) need a GPU environment and are not covered here.
+# The baseline transcription notebooks (experiment 01) need a GPU environment and are not covered here.
 pandas>=1.5
 numpy>=1.23
 jiwer>=3.0
 requests>=2.25
 google-genai>=1.0
+scikit-learn>=1.3
