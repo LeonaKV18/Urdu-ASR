@@ -1,6 +1,6 @@
 # 02 Released correctors
 
-Haider et al.'s Qwen3-4B and Tiny-Aya-Fire LoRA adapters correct the Whisper-large-v3, Omnilingual and Indic Transcribe transcripts, one transcript at a time. Only the first line of a model's output is used; Qwen3-4B's line is also cut where it is closest to the input transcript, because it does not stop after the correction. Clips: the 1,776 UrduSpeech benchmark clips, 251 FLEURS test and validation clips, and 1,025 UrduSpeech corpus clips from round 1.
+Haider et al.'s Qwen3-4B and Tiny-Aya-Fire LoRA adapters correct the Whisper-large-v3, Omnilingual and Indic Transcribe transcripts, one transcript at a time. The prompt is sent in chat format, and the first line of the output is used. Clips: the 1,776 UrduSpeech benchmark clips, 251 FLEURS test and validation clips, and 1,025 UrduSpeech corpus clips from round 1.
 
 It shows how much an already trained Urdu corrector helps each recogniser.
 
