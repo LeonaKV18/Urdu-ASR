@@ -411,7 +411,7 @@ def merge():
           f"({int((~complete & (samples.split != 'excluded')).sum())} still missing); {int(bad.sum())} removed by rule 5")
     rows = []
     for (split, category), part in table.groupby(["split", "category"]):
-        row = {"split": split, "category": category, "clips": len(part), "hours": round(part.duration_s.sum() / 3600, 2)}
+        row = {"split": split, "category": category, "clips": len(part), "hours": round(pd.to_numeric(part.duration_s, errors="coerce").sum() / 3600, 2)}
         for stem in stems:
             row[f"{stem}_WER_%"] = round(100 * jiwer.wer(list(part.reference_clean), list(part[f"{stem}_clean"])), 2)
         rows.append(row)
