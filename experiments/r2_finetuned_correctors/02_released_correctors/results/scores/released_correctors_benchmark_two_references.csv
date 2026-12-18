@@ -1,0 +1,10 @@
+﻿version,clips,WER_%_vs_ground_truth,WER_%_vs_Transcription
+Whisper-large-v3 (baseline),175,16.38,16.79
+Omnilingual LLM 1B v2 (baseline),175,15.12,15.48
+Indic Transcribe Core (baseline),175,7.51,7.88
+Whisper-large-v3 + Qwen3-4B adapter (released),175,16.42,16.81
+Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),175,15.63,15.94
+Indic Transcribe Core + Qwen3-4B adapter (released),175,8.71,9.06
+Whisper-large-v3 + Tiny-Aya-Fire adapter (released),175,14.51,14.9
+Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),175,14.29,14.67
+Indic Transcribe Core + Tiny-Aya-Fire adapter (released),175,8.36,8.73

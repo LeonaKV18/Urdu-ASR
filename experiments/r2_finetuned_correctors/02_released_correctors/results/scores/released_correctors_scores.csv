@@ -1,0 +1,73 @@
+﻿dataset,subset,clips_scored,clips,reference_words,version,WER_%,CER_%,substitutions_%,deletions_%,insertions_%,recogniser_min,method_min,llm_calls,tokens_in,tokens_out,errors_or_cut_off
+UrduSpeech,"test, all clips",all clips,1776,34636,Whisper-large-v3 (baseline),22.47,13.03,13.0,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Omnilingual LLM 1B v2 (baseline),19.86,11.24,13.2,4.32,2.34,21.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic Transcribe Core (baseline),11.63,6.73,6.66,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Whisper-large-v3 + Qwen3-4B adapter (released),22.81,13.9,13.12,4.76,4.93,17.3,7.9,1776.0,231126.0,107659.0,5.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),19.77,11.39,12.61,4.44,2.71,21.3,7.1,1776.0,230102.0,103207.0,4.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic Transcribe Core + Qwen3-4B adapter (released),13.06,7.78,7.62,2.53,2.92,10.5,7.5,1776.0,231819.0,105587.0,2.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),22.64,14.17,12.58,4.83,5.23,17.3,4.2,1776.0,808937.0,51986.0,9.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),19.07,11.03,12.07,4.41,2.59,21.3,4.1,1776.0,808147.0,49621.0,4.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),12.86,7.68,7.43,2.43,2.99,10.5,4.1,1776.0,809107.0,50394.0,2.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Whisper-large-v3 (baseline),22.45,13.02,12.99,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Omnilingual LLM 1B v2 (baseline),19.84,11.08,13.19,4.32,2.33,21.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic Transcribe Core (baseline),11.62,6.72,6.65,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Whisper-large-v3 + Qwen3-4B adapter (released),22.79,13.89,13.11,4.76,4.92,17.3,7.9,1770.0,230650.0,107610.0,5.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),19.75,11.22,12.6,4.44,2.7,21.3,7.0,1770.0,229431.0,102835.0,3.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic Transcribe Core + Qwen3-4B adapter (released),13.06,7.78,7.62,2.53,2.92,10.5,7.5,1770.0,231346.0,105546.0,2.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),22.62,14.16,12.57,4.83,5.22,17.3,4.2,1770.0,806343.0,51956.0,9.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),19.05,10.86,12.06,4.41,2.58,21.3,4.1,1770.0,805519.0,49422.0,3.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),12.85,7.68,7.43,2.43,2.99,10.5,4.1,1770.0,806513.0,50368.0,2.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Whisper-large-v3 + Qwen3-4B adapter (released),16.42,9.06,11.33,2.91,2.18,7.3,1.2,175.0,28713.0,16609.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),15.63,8.71,9.34,4.29,2.0,8.1,1.2,175.0,28755.0,16425.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic Transcribe Core + Qwen3-4B adapter (released),8.71,4.36,5.78,1.29,1.64,6.3,1.2,175.0,29143.0,17132.0,1.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),14.51,8.18,9.53,3.09,1.89,7.3,0.6,175.0,83106.0,8543.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),14.29,7.86,8.51,4.18,1.6,8.1,0.6,175.0,83074.0,8422.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),8.36,3.83,5.45,1.18,1.73,6.3,0.6,175.0,83317.0,8647.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Whisper-large-v3 + Qwen3-4B adapter (released),16.42,9.06,11.33,2.91,2.18,7.3,1.2,175.0,28713.0,16609.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),15.63,8.71,9.34,4.29,2.0,8.1,1.2,175.0,28755.0,16425.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic Transcribe Core + Qwen3-4B adapter (released),8.71,4.36,5.78,1.29,1.64,6.3,1.2,175.0,29143.0,17132.0,1.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),14.51,8.18,9.53,3.09,1.89,7.3,0.6,175.0,83106.0,8543.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),14.29,7.86,8.51,4.18,1.6,8.1,0.6,175.0,83074.0,8422.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),8.36,3.83,5.45,1.18,1.73,6.3,0.6,175.0,83317.0,8647.0,0.0
+FLEURS,test + validation,all clips,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,all clips,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,all clips,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,all clips,251,6816,Whisper-large-v3 + Qwen3-4B adapter (released),21.23,9.17,15.95,2.22,3.07,9.7,1.4,251.0,39117.0,21299.0,0.0
+FLEURS,test + validation,all clips,251,6816,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),16.01,6.13,11.53,2.2,2.27,9.8,1.4,251.0,39044.0,21273.0,1.0
+FLEURS,test + validation,all clips,251,6816,Indic Transcribe Core + Qwen3-4B adapter (released),14.19,5.86,9.52,1.78,2.89,8.4,1.4,251.0,39219.0,21292.0,0.0
+FLEURS,test + validation,all clips,251,6816,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),19.67,8.65,14.47,2.19,3.02,9.7,0.8,251.0,118200.0,11088.0,0.0
+FLEURS,test + validation,all clips,251,6816,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),15.11,5.91,10.81,1.91,2.39,9.8,0.8,251.0,118156.0,11046.0,0.0
+FLEURS,test + validation,all clips,251,6816,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),13.34,5.25,9.15,1.57,2.61,8.4,0.8,251.0,118239.0,11050.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Whisper-large-v3 + Qwen3-4B adapter (released),21.23,9.17,15.95,2.22,3.07,9.7,1.4,251.0,39117.0,21299.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),16.01,6.13,11.53,2.2,2.27,9.8,1.4,251.0,39044.0,21273.0,1.0
+FLEURS,test + validation,references with 3+ words,251,6816,Indic Transcribe Core + Qwen3-4B adapter (released),14.19,5.86,9.52,1.78,2.89,8.4,1.4,251.0,39219.0,21292.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),19.67,8.65,14.47,2.19,3.02,9.7,0.8,251.0,118200.0,11088.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),15.11,5.91,10.81,1.91,2.39,9.8,0.8,251.0,118156.0,11046.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),13.34,5.25,9.15,1.57,2.61,8.4,0.8,251.0,118239.0,11050.0,0.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Whisper-large-v3 (baseline),22.9,12.57,13.67,5.02,4.22,70.6,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Omnilingual LLM 1B v2 (baseline),14.76,7.57,9.04,3.99,1.73,90.3,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Indic Transcribe Core (baseline),9.71,5.07,5.6,1.83,2.27,61.4,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Whisper-large-v3 + Qwen3-4B adapter (released),22.49,14.36,12.13,5.35,5.0,70.6,13.8,1025.0,238987.0,173188.0,7.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),15.88,9.21,9.11,4.46,2.31,90.3,12.5,1025.0,236398.0,166455.0,2.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Indic Transcribe Core + Qwen3-4B adapter (released),11.27,6.49,6.26,2.23,2.79,61.4,13.1,1025.0,240757.0,171005.0,1.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),21.52,13.68,11.41,5.14,4.98,70.6,6.0,1025.0,520713.0,87742.0,14.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),15.31,8.81,8.9,4.12,2.29,90.3,5.8,1025.0,520485.0,85028.0,3.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",all clips,1025,54895,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),10.41,5.99,5.75,2.06,2.6,61.4,5.9,1025.0,522040.0,86251.0,2.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Whisper-large-v3 (baseline),22.83,12.5,13.64,5.01,4.17,70.4,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Omnilingual LLM 1B v2 (baseline),14.61,7.45,9.01,3.99,1.61,90.2,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Indic Transcribe Core (baseline),9.15,4.59,5.57,1.83,1.76,61.0,,,,,
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Whisper-large-v3 + Qwen3-4B adapter (released),22.4,14.29,12.1,5.35,4.95,70.4,13.7,999.0,236892.0,172956.0,7.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Omnilingual LLM 1B v2 + Qwen3-4B adapter (released),15.72,9.08,9.07,4.46,2.19,90.2,12.5,999.0,234217.0,166116.0,2.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Indic Transcribe Core + Qwen3-4B adapter (released),10.72,6.0,6.22,2.22,2.27,61.0,12.7,999.0,237640.0,168884.0,0.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Whisper-large-v3 + Tiny-Aya-Fire adapter (released),21.44,13.62,11.38,5.14,4.93,70.4,6.0,999.0,509472.0,87560.0,12.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Omnilingual LLM 1B v2 + Tiny-Aya-Fire adapter (released),15.16,8.68,8.87,4.12,2.17,90.2,5.8,999.0,509189.0,84772.0,1.0
+UrduSpeech,"corpus, round 1 clips (Gemini references)",references with 3+ words,999,54855,Indic Transcribe Core + Tiny-Aya-Fire adapter (released),9.86,5.51,5.72,2.06,2.08,61.0,5.8,999.0,510535.0,85543.0,0.0

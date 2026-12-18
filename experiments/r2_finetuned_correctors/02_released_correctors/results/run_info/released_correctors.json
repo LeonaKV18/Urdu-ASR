@@ -1,0 +1,44 @@
+{
+  "notebook": "released_correctors",
+  "models": {
+    "qwen3_4b": {
+      "label": "Qwen3-4B",
+      "base": "Qwen/Qwen3-4B-Instruct-2507",
+      "adapter": "sajjadiba/urdu-asr-error-correction-qwen3-4b",
+      "revision": "56815523c99bc5a6d21349f2ef43070caf0a7499"
+    },
+    "tiny_aya_fire": {
+      "label": "Tiny-Aya-Fire",
+      "base": "CohereLabs/tiny-aya-fire",
+      "adapter": "sajjadiba/urdu-asr-error-correction-tiny-aya-fire",
+      "revision": "a168e79d4209eeb7345b8e459d771ca3eece97cb"
+    }
+  },
+  "inputs": [
+    "whisper_large_v3",
+    "omnilingual_llm_1b_v2",
+    "indic_transcribe_core"
+  ],
+  "use_chat_template": true,
+  "batch": 8,
+  "decoding": "greedy; max new tokens = 1.5 x the longest input line in the batch + 32",
+  "machine": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-84-generic-x86_64-with-glibc2.35"
+  },
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "jiwer": "4.0.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "peft": "0.21.3"
+  },
+  "normaliser": "clean_urdu v1",
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42
+  },
+  "limit": null,
+  "llm_wall_minutes": 98.5
+}
