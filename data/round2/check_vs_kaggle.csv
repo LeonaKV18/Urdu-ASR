@@ -1,0 +1,4 @@
+recogniser,clips,identical_%,words_differing_%,WER_kaggle_%,WER_this_machine_%
+whisper_large_v3,100,94.0,0.51,21.37,21.31
+omnilingual_llm_1b_v2,100,100.0,0.0,15.92,15.92
+indic_transcribe_core,100,94.0,0.35,9.62,9.46
