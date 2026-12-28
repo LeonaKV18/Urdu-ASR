@@ -1,0 +1,49 @@
+﻿dataset,subset,clips_scored,clips,reference_words,version,WER_%,CER_%,substitutions_%,deletions_%,insertions_%,recogniser_min,method_min,llm_calls,tokens_in,tokens_out,errors_or_cut_off
+UrduSpeech,"test, all clips",all clips,1776,34636,Whisper-large-v3 (baseline),22.47,13.03,13.0,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Omnilingual LLM 1B v2 (baseline),19.86,11.24,13.2,4.32,2.34,21.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic Transcribe Core (baseline),11.63,6.73,6.66,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic + loop guard (no voter),10.92,6.07,6.64,2.24,2.04,49.0,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Trained voter,10.73,6.18,6.39,2.27,2.07,49.0,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,"test, all clips",all clips,1776,34636,"Trained voter, loop guard",10.73,6.18,6.39,2.27,2.07,49.0,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Whisper-large-v3 (baseline),22.45,13.02,12.99,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Omnilingual LLM 1B v2 (baseline),19.84,11.08,13.19,4.32,2.33,21.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic Transcribe Core (baseline),11.62,6.72,6.65,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic + loop guard (no voter),10.91,6.06,6.64,2.24,2.04,49.0,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Trained voter,10.72,6.17,6.38,2.27,2.06,49.0,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,"Trained voter, loop guard",10.71,6.17,6.38,2.27,2.06,49.0,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic + loop guard (no voter),7.51,3.01,5.13,0.98,1.4,21.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Trained voter,6.89,3.19,4.44,1.02,1.44,21.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,"Trained voter, loop guard",6.89,3.19,4.44,1.02,1.44,21.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic + loop guard (no voter),7.51,3.01,5.13,0.98,1.4,21.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Trained voter,6.89,3.19,4.44,1.02,1.44,21.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,"Trained voter, loop guard",6.89,3.19,4.44,1.02,1.44,21.7,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,all clips,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,all clips,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,all clips,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,all clips,251,6816,Indic + loop guard (no voter),12.57,4.71,8.44,1.42,2.71,27.8,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,all clips,251,6816,Trained voter,12.43,4.85,8.38,1.41,2.64,27.8,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,all clips,251,6816,"Trained voter, loop guard",12.43,4.85,8.38,1.41,2.64,27.8,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Indic + loop guard (no voter),12.57,4.71,8.44,1.42,2.71,27.8,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Trained voter,12.43,4.85,8.38,1.41,2.64,27.8,0.0,0.0,0.0,0.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,"Trained voter, loop guard",12.43,4.85,8.38,1.41,2.64,27.8,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,dev,all clips,2018,47409,Whisper-large-v3 (baseline),26.68,17.44,13.9,5.91,6.87,21.6,,,,,
+UrduSpeech,dev,all clips,2018,47409,Omnilingual LLM 1B v2 (baseline),21.14,11.78,13.43,4.76,2.94,30.4,,,,,
+UrduSpeech,dev,all clips,2018,47409,Indic Transcribe Core (baseline),11.7,6.64,6.98,2.18,2.55,12.6,,,,,
+UrduSpeech,dev,all clips,2018,47409,Indic + loop guard (no voter),11.7,6.64,6.98,2.18,2.55,64.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,dev,all clips,2018,47409,Trained voter,11.41,6.72,6.66,2.2,2.55,64.7,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,dev,all clips,2018,47409,"Trained voter, loop guard",11.41,6.72,6.66,2.2,2.55,64.7,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,dev,references with 3+ words,2018,47409,Whisper-large-v3 (baseline),26.68,17.44,13.9,5.91,6.87,21.6,,,,,
+UrduSpeech,dev,references with 3+ words,2018,47409,Omnilingual LLM 1B v2 (baseline),21.14,11.78,13.43,4.76,2.94,30.4,,,,,
+UrduSpeech,dev,references with 3+ words,2018,47409,Indic Transcribe Core (baseline),11.7,6.64,6.98,2.18,2.55,12.6,,,,,
+UrduSpeech,dev,references with 3+ words,2018,47409,Indic + loop guard (no voter),11.7,6.64,6.98,2.18,2.55,64.7,0.0,0.0,0.0,0.0,0.0
+UrduSpeech,dev,references with 3+ words,2018,47409,Trained voter,11.41,6.72,6.66,2.2,2.55,64.7,0.1,0.0,0.0,0.0,0.0
+UrduSpeech,dev,references with 3+ words,2018,47409,"Trained voter, loop guard",11.41,6.72,6.66,2.2,2.55,64.7,0.1,0.0,0.0,0.0,0.0

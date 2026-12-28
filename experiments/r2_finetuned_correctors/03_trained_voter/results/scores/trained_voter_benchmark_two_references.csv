@@ -1,0 +1,7 @@
+﻿version,clips,WER_%_vs_ground_truth,WER_%_vs_Transcription
+Whisper-large-v3 (baseline),175,16.38,16.79
+Omnilingual LLM 1B v2 (baseline),175,15.12,15.48
+Indic Transcribe Core (baseline),175,7.51,7.88
+Indic + loop guard (no voter),175,7.51,7.88
+Trained voter,175,6.89,7.26
+"Trained voter, loop guard",175,6.89,7.26

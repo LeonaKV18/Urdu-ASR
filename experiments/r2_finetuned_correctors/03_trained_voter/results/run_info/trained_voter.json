@@ -1,0 +1,59 @@
+{
+  "notebook": "trained_voter",
+  "llm": "none",
+  "model": "scikit-learn HistGradientBoostingClassifier",
+  "settings": {
+    "max_iter": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "training_clips": 17982,
+  "training_rows": 289409,
+  "loop_guard": {
+    "ratio": 1.5,
+    "extra_words": 3,
+    "clips_caught": [
+      "urduspeech/benchmark/US-benchmark-Std/short/COMEDYSHOW/audio/SPEAKER_018_COMEDYSHOW_0511",
+      "urduspeech/corpus/US-Std/long/film/audio/SPEAKER_0003_FILM_000021",
+      "urduspeech/corpus/US-Std/long/film/audio/SPEAKER_0278_FILM_003701",
+      "urduspeech/corpus/US-Std/short/comedy_show/audio/SPEAKER_0140_COMEDY_SHOW_004002",
+      "urduspeech/corpus/US-Std/short/comedy_show/audio/SPEAKER_0268_COMEDY_SHOW_008489",
+      "urduspeech/corpus/US-Std/short/comedy_show/audio/SPEAKER_0270_COMEDY_SHOW_008369",
+      "urduspeech/corpus/US-Std/short/drama/audio/SPEAKER_1397_DRAMA_013407",
+      "urduspeech/corpus/US-Std/short/drama/audio/SPEAKER_1466_DRAMA_014047",
+      "urduspeech/corpus/US-Std/short/film/audio/SPEAKER_0242_FILM_003323",
+      "urduspeech/corpus/US-Std/short/film/audio/SPEAKER_0447_FILM_005262",
+      "urduspeech/corpus/US-Std/short/podcast/audio/SPEAKER_0049_PODCAST_004709",
+      "urduspeech/corpus/US-Std/short/podcast/audio/SPEAKER_0049_PODCAST_004734",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0004_ROADSIDE_INTERVIEW_000400",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0004_ROADSIDE_INTERVIEW_000428",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0005_ROADSIDE_INTERVIEW_000177",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0031_ROADSIDE_INTERVIEW_000805",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0291_ROADSIDE_INTERVIEW_004499",
+      "urduspeech/corpus/US-Std/short/roadside_interview/audio/SPEAKER_0296_ROADSIDE_INTERVIEW_004477",
+      "urduspeech/corpus/US-Std/short/vlogs/audio/SPEAKER_0058_VLOGS_001380",
+      "urduspeech/corpus/US-Std/short/vlogs/audio/SPEAKER_0071_VLOGS_001756",
+      "urduspeech/corpus/US-Std/short/vlogs/audio/SPEAKER_0166_VLOGS_003244",
+      "urduspeech/corpus/US-Std/short/youtube_review/audio/SPEAKER_0016_YOUTUBE_REVIEW_000149"
+    ]
+  },
+  "machine": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-84-generic-x86_64-with-glibc2.35"
+  },
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "jiwer": "4.0.0",
+    "scikit-learn": "1.7.2"
+  },
+  "normaliser": "clean_urdu v1",
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42
+  },
+  "limit": null,
+  "wall_minutes": 0.6
+}
