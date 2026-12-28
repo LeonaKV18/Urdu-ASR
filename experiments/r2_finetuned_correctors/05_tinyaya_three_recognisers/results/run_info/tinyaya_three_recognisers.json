@@ -1,0 +1,67 @@
+{
+  "notebook": "tinyaya_three_recognisers",
+  "model": {
+    "label": "Tiny-Aya-Fire",
+    "base": "CohereLabs/tiny-aya-fire",
+    "adapter": "sajjadiba/urdu-asr-error-correction-tiny-aya-fire",
+    "revision": "a168e79d4209eeb7345b8e459d771ca3eece97cb"
+  },
+  "inputs": [
+    "indic_transcribe_core",
+    "omnilingual_llm_1b_v2",
+    "whisper_large_v3"
+  ],
+  "training": {
+    "epochs": 2,
+    "learning_rate": 0.0002,
+    "batch": 4,
+    "accumulate": 4,
+    "eval_every": 250,
+    "patience": 3,
+    "max_tokens": 2048,
+    "seed": 42,
+    "optimiser": "AdamW, cosine schedule, 5% warmup, bf16 base weights, gradient checkpointing",
+    "target": "Gemini-written reference, punctuation removed",
+    "training_clips": 17982,
+    "dropped_too_long": 0,
+    "dev_clips": 2018,
+    "updates": 2248,
+    "planned_updates": 2248,
+    "best_dev_loss": 0.3843,
+    "stopped_early": false,
+    "train_minutes": 45.9,
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ]
+    }
+  },
+  "adapter_saved_in": "/home/fyp_student/urdu_asr/adapters/tinyaya_three_recognisers",
+  "decoding": "greedy; first output line",
+  "machine": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-84-generic-x86_64-with-glibc2.35",
+    "gpu": "NVIDIA GeForce RTX 4080"
+  },
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "jiwer": "4.0.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "peft": "0.21.3"
+  },
+  "normaliser": "clean_urdu v1",
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42
+  },
+  "limit": null,
+  "generation_wall_minutes": 3.9
+}
