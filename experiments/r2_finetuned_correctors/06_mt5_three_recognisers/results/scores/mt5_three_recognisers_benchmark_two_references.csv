@@ -1,0 +1,7 @@
+﻿version,clips,WER_%_vs_ground_truth,WER_%_vs_Transcription
+Whisper-large-v3 (baseline),175,16.38,16.79
+Omnilingual LLM 1B v2 (baseline),175,15.12,15.48
+Indic Transcribe Core (baseline),175,7.51,7.88
+mT5-small fine-tuned on all three recognisers,175,7.96,8.33
+Tiny-Aya fine-tuned on all three recognisers,175,7.07,7.44
+Tiny-Aya fine-tuned on Indic,175,7.53,7.91

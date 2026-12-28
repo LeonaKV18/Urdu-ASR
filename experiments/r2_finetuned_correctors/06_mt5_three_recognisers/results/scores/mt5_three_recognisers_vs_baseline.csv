@@ -1,0 +1,19 @@
+﻿dataset,subset,clips_scored,clips,corrected,baseline,WER_corrected_%,WER_baseline_%,difference,interval_low,interval_high,group_interval_low,group_interval_high,result,lines_changed_%,lines_improved,lines_worsened
+UrduSpeech,"test, all clips",all clips,1776,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),11.64,11.63,0.01,-0.26,0.27,-0.22,0.28,no reliable difference,23.1,174,152
+UrduSpeech,"test, all clips",all clips,1776,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,11.64,11.33,0.31,0.04,0.59,0.06,0.69,baseline lower,38.2,243,287
+UrduSpeech,"test, all clips",all clips,1776,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,11.64,11.78,-0.15,-0.44,0.15,-0.43,0.25,no reliable difference,32.9,273,186
+UrduSpeech,"test, all clips",references with 3+ words,1770,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),11.62,11.62,0.0,-0.26,0.3,-0.23,0.28,no reliable difference,23.2,174,151
+UrduSpeech,"test, all clips",references with 3+ words,1770,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,11.62,11.32,0.3,0.01,0.62,0.05,0.67,baseline lower,38.3,243,286
+UrduSpeech,"test, all clips",references with 3+ words,1770,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,11.62,11.77,-0.15,-0.45,0.17,-0.43,0.25,no reliable difference,33.0,273,185
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),7.96,7.51,0.45,-0.67,1.74,-0.8,2.46,no reliable difference,38.9,32,25
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,7.96,7.07,0.89,-0.12,2.2,-0.36,2.79,no reliable difference,44.0,27,37
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,7.96,7.53,0.44,-0.76,1.83,-0.86,2.72,no reliable difference,47.4,40,28
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),7.96,7.51,0.45,-0.67,1.74,-0.8,2.46,no reliable difference,38.9,32,25
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,7.96,7.07,0.89,-0.12,2.2,-0.36,2.79,no reliable difference,44.0,27,37
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,7.96,7.53,0.44,-0.76,1.83,-0.86,2.72,no reliable difference,47.4,40,28
+FLEURS,test + validation,all clips,251,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),12.66,12.57,0.09,-0.22,0.39,-0.24,0.46,no reliable difference,18.3,17,20
+FLEURS,test + validation,all clips,251,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,12.66,11.56,1.1,0.57,1.72,0.44,1.79,baseline lower,49.4,29,69
+FLEURS,test + validation,all clips,251,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,12.66,12.91,-0.25,-0.68,0.24,-0.74,0.27,no reliable difference,41.0,41,29
+FLEURS,test + validation,references with 3+ words,251,mT5-small fine-tuned on all three recognisers,Indic Transcribe Core (baseline),12.66,12.57,0.09,-0.22,0.39,-0.24,0.46,no reliable difference,18.3,17,20
+FLEURS,test + validation,references with 3+ words,251,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on all three recognisers,12.66,11.56,1.1,0.57,1.72,0.44,1.79,baseline lower,49.4,29,69
+FLEURS,test + validation,references with 3+ words,251,mT5-small fine-tuned on all three recognisers,Tiny-Aya fine-tuned on Indic,12.66,12.91,-0.25,-0.68,0.24,-0.74,0.27,no reliable difference,41.0,41,29
