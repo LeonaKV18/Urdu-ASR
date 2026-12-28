@@ -1,0 +1,31 @@
+﻿dataset,subset,clips_scored,clips,reference_words,version,WER_%,CER_%,substitutions_%,deletions_%,insertions_%,recogniser_min,method_min,llm_calls,tokens_in,tokens_out,errors_or_cut_off
+UrduSpeech,"test, all clips",all clips,1776,34636,Whisper-large-v3 (baseline),22.47,13.03,13.0,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Omnilingual LLM 1B v2 (baseline),19.86,11.24,13.2,4.32,2.34,21.3,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Indic Transcribe Core (baseline),11.63,6.73,6.66,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",all clips,1776,34636,Tiny-Aya-Fire fine-tuned on Indic,11.78,7.06,6.55,2.66,2.57,10.5,2.7,1776.0,162643.0,49024.0,2.0
+UrduSpeech,"test, all clips",all clips,1776,34636,Sajjad's Tiny-Aya adapter on Indic,12.86,7.68,7.43,2.43,2.99,10.5,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Whisper-large-v3 (baseline),22.45,13.02,12.99,4.66,4.8,17.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Omnilingual LLM 1B v2 (baseline),19.84,11.08,13.19,4.32,2.33,21.3,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Indic Transcribe Core (baseline),11.62,6.72,6.65,2.24,2.73,10.5,,,,,
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Tiny-Aya-Fire fine-tuned on Indic,11.77,7.05,6.55,2.66,2.57,10.5,2.7,1770.0,162233.0,48997.0,2.0
+UrduSpeech,"test, all clips",references with 3+ words,1770,34626,Sajjad's Tiny-Aya adapter on Indic,12.85,7.68,7.43,2.43,2.99,10.5,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Tiny-Aya-Fire fine-tuned on Indic,7.53,3.36,4.94,1.31,1.27,6.3,0.4,175.0,19617.0,8398.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,5501,Sajjad's Tiny-Aya adapter on Indic,8.36,3.83,5.45,1.18,1.73,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Whisper-large-v3 (baseline),16.38,7.3,12.03,3.07,1.27,7.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Omnilingual LLM 1B v2 (baseline),15.12,7.51,9.6,4.02,1.51,8.1,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Indic Transcribe Core (baseline),7.51,3.01,5.13,0.98,1.4,6.3,,,,,
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Tiny-Aya-Fire fine-tuned on Indic,7.53,3.36,4.94,1.31,1.27,6.3,0.4,175.0,19617.0,8398.0,0.0
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,5501,Sajjad's Tiny-Aya adapter on Indic,8.36,3.83,5.45,1.18,1.73,6.3,,,,,
+FLEURS,test + validation,all clips,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,all clips,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,all clips,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,all clips,251,6816,Tiny-Aya-Fire fine-tuned on Indic,12.91,4.74,8.85,1.47,2.6,8.4,0.5,251.0,26875.0,10814.0,0.0
+FLEURS,test + validation,all clips,251,6816,Sajjad's Tiny-Aya adapter on Indic,13.34,5.25,9.15,1.57,2.61,8.4,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Whisper-large-v3 (baseline),20.64,7.41,16.05,1.89,2.7,9.7,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Omnilingual LLM 1B v2 (baseline),15.24,5.08,11.21,2.05,1.98,9.8,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Indic Transcribe Core (baseline),12.57,4.71,8.44,1.42,2.71,8.4,,,,,
+FLEURS,test + validation,references with 3+ words,251,6816,Tiny-Aya-Fire fine-tuned on Indic,12.91,4.74,8.85,1.47,2.6,8.4,0.5,251.0,26875.0,10814.0,0.0
+FLEURS,test + validation,references with 3+ words,251,6816,Sajjad's Tiny-Aya adapter on Indic,13.34,5.25,9.15,1.57,2.61,8.4,,,,,

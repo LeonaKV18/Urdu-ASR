@@ -1,0 +1,13 @@
+﻿dataset,subset,clips_scored,clips,corrected,baseline,WER_corrected_%,WER_baseline_%,difference,interval_low,interval_high,group_interval_low,group_interval_high,result,lines_changed_%,lines_improved,lines_worsened
+UrduSpeech,"test, all clips",all clips,1776,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),11.78,11.63,0.16,0.01,0.32,-0.06,0.32,baseline lower,23.1,130,186
+UrduSpeech,"test, all clips",all clips,1776,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,11.78,12.86,-1.08,-1.3,-0.86,-1.29,-0.88,corrected lower,38.1,370,158
+UrduSpeech,"test, all clips",references with 3+ words,1770,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),11.77,11.62,0.15,0.0,0.32,-0.06,0.32,baseline lower,23.2,130,185
+UrduSpeech,"test, all clips",references with 3+ words,1770,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,11.77,12.85,-1.08,-1.32,-0.86,-1.3,-0.88,corrected lower,38.2,370,157
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),7.53,7.51,0.02,-0.48,0.49,-0.47,0.44,no reliable difference,33.1,21,23
+UrduSpeech,"test, 175 news + podcast clips",all clips,175,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,7.53,8.36,-0.84,-1.44,-0.23,-1.25,-0.15,corrected lower,50.3,52,22
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),7.53,7.51,0.02,-0.48,0.49,-0.47,0.44,no reliable difference,33.1,21,23
+UrduSpeech,"test, 175 news + podcast clips",references with 3+ words,175,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,7.53,8.36,-0.84,-1.44,-0.23,-1.25,-0.15,corrected lower,50.3,52,22
+FLEURS,test + validation,all clips,251,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),12.91,12.57,0.34,-0.01,0.69,-0.01,0.71,no reliable difference,31.5,14,30
+FLEURS,test + validation,all clips,251,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,12.91,13.34,-0.43,-1.03,0.19,-1.07,0.22,no reliable difference,47.8,48,29
+FLEURS,test + validation,references with 3+ words,251,Tiny-Aya-Fire fine-tuned on Indic,Indic Transcribe Core (baseline),12.91,12.57,0.34,-0.01,0.69,-0.01,0.71,no reliable difference,31.5,14,30
+FLEURS,test + validation,references with 3+ words,251,Tiny-Aya-Fire fine-tuned on Indic,Sajjad's Tiny-Aya adapter on Indic,12.91,13.34,-0.43,-1.03,0.19,-1.07,0.22,no reliable difference,47.8,48,29
