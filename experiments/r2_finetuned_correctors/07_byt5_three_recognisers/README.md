@@ -22,4 +22,14 @@ NVIDIA GeForce RTX 4080 (16 GB), Ubuntu 22.04.4 LTS.
 
 ## Results
 
-Not run yet.
+RTX 4080, `LIMIT = None`. Trained on 17,982 train clips with 2,018 dev clips for 65.5 minutes: 9 dev checks. It stopped early at update 3,372 of 5,620 planned. Best dev loss 0.0965 at update 2,248. Correcting 2,027 clips (1,776 benchmark, 251 FLEURS) took 3.5 minutes: 2,015 outputs are `ok`, 12 are `cut_off`, 0 are empty.
+
+**WER %** (Indic Transcribe Core alone, ByT5-small (fine-tuned), and the 95% paired-bootstrap interval of the difference)
+
+| Clips | Number | Indic Transcribe Core alone | ByT5-small (fine-tuned) | Difference (95% interval) |
+|---|---|---|---|---|
+| UrduSpeech benchmark, all | 1,776 | 11.63 | 12.46 | +0.83 [+0.11, +1.70] |
+| UrduSpeech benchmark, news + podcast | 175 | 7.51 | 10.78 | +3.27 [-0.23, +8.04] |
+| FLEURS test + validation | 251 | 12.57 | 12.44 | -0.13 [-0.41, +0.15] |
+
+The intervals for every pair are in `byt5_three_recognisers_vs_baseline.csv`.
